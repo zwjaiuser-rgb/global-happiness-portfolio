@@ -1,0 +1,41 @@
+﻿研究问题编号,国家或范围,具体问题或主题,归档文件名,类型,项目来源或提取位置,来源或图表链接,数据口径及用途
+一,全球,各年幸福度排名,研究问题一全球_各年幸福度排名_排名动画.csv,公开图绑定数据,Flourish 排名动画 30996107 公开嵌入数据,https://flo.uri.sh/visualisation/30996107/embed,167国，14个年份。直接还原公开动画内嵌数据。
+一,全球,各年幸福度排名,研究问题一全球_各年幸福度排名_排名动画注释.csv,公开图绑定数据,Flourish 排名动画 30996107 captions 表,https://flo.uri.sh/visualisation/30996107/embed,2条时间段注释，按需导入排名动画的Captions数据页。
+一,全球,幸福度的时空差异,研究问题一全球_幸福度的时空差异_交互地图国家年度表.csv,图表数据,rq1_happiness.csv,https://zwjaiuser-rgb.github.io/visualiz/,"2,116条，167国，14个有记录的年份，2013年不在项目快照中。"
+一,全球,幸福度的时空差异,研究问题一全球_幸福度的时空差异_交互地图网页输入.json,图表数据,rq1_happiness.json,https://zwjaiuser-rgb.github.io/visualiz/,地图网页引用同名数据的项目文件。
+一,全球,幸福度的时空差异,研究问题一全球_幸福度的时空差异_全球趋势折线图.csv,分析辅助,rq1_global_annual_stats.csv,https://www.worldhappiness.report/,14个年度汇总，国家等权计入，每年的样本量可变。
+一,全球,幸福度的时空差异,研究问题一全球_幸福度的时空差异_固定国家样本对照.csv,分析辅助,rq1_common_country_comparison.csv,https://www.worldhappiness.report/,用于检查国家样本构成变动。
+一,全球,幸福度的时空差异,研究问题一全球_幸福度的时空差异_地区趋势折线图.csv,分析辅助,rq1_region_trends.csv,https://www.worldhappiness.report/,84个地区—年度汇总。
+三,全球,GDP与幸福度背离,研究问题三全球_GDP与幸福度背离_对照热力图.csv,Tableau输入,rq3_economy.csv,,"2,051条，160国，14个年份。人均GDP保留项目原表单位和价格口径状态。"
+三,全球,GDP与幸福度背离,研究问题三全球_GDP与幸福度背离_对照热力图.twb,图表副本,v1散点图.twb,,连接路径已更新至本机归档CSV，迁移机器后可在Tableau重新定位数据源。
+三,刚果共和国,油租占GDP比重变化,研究问题三刚果共和国_油租占GDP比重变化_瀑布图.csv,可导入Flourish,outputs/rq3_congo_case/rq3_congo_case_wide.csv,https://flo.uri.sh/visualisation/31033816/embed,Year绑定标签，Value绑定数值。2012至2014跨期，末行Value为空，由模板结算2021年终点。
+三,刚果共和国,油租占GDP比重变化,研究问题三刚果共和国_油租占GDP比重变化_瀑布图原整理表.xlsx,历史工作表,rq3_congo_rents.xlsx,https://flo.uri.sh/visualisation/31033816/embed,旧表末行标2022且填了期末水平。导入图表请使用同主题CSV。
+三,刚果共和国,石油与产业结构,研究问题三刚果共和国_石油与产业结构_产业桑基图历史工作簿.xlsx,历史备查,数据源/rq3_congo_oilrent.csv,,原文件为Excel工作簿，已修正扩展名。油租瀑布图请使用独立CSV。
+三,刚果共和国,石油与社会保障资金去向,研究问题三刚果共和国_石油与社会保障资金去向_桑基图来源和校验.json,核验记录,outputs/rq3_congo_evidence/sources_and_checks.json,,包含财政公告和项目报告来源。
+三,刚果共和国,石油与社会保障资金去向,研究问题三刚果共和国_石油与社会保障资金去向_社会保障桑基图原始报告.pdf,原始报告,outputs/rq3_congo_evidence/lisungi_original_report.pdf,https://documents1.worldbank.org/curated/en/099111124112029221/pdf/BOSIB1b55c4f490ca19a1b1b7a848347be2.pdf,世界银行P145263，成本明细见报告印刷页44表3。
+三,刚果共和国,石油与社会保障资金去向,研究问题三刚果共和国_石油与社会保障资金去向_财政及社会保障桑基图.csv,图表数据,outputs/rq3_congo_evidence/congo_verified_flows.csv,https://documents1.worldbank.org/curated/en/099111124112029221/pdf/BOSIB1b55c4f490ca19a1b1b7a848347be2.pdf,23条。按场景筛选财政与Lisungi，两者分别使用十亿中非法郎与百万美元。出处和页码见表内。
+三,刚果共和国,石油与社会保障资金去向,研究问题三刚果共和国_石油与社会保障资金去向_财政及社会保障桑基图.html,图表副本,outputs/rq3_congo_evidence/congo-evidence-sankey.html,,财政和Lisungi双场景。
+三,刚果共和国,经济结构与幸福变化,研究问题三刚果共和国_经济结构与幸福变化_产业桑基图.html,图表副本,outputs/rq3_congo_story/congo-sankey-story.html,,故事版公开展示对应的本地输出。
+三,刚果共和国,经济结构与幸福变化,研究问题三刚果共和国_经济结构与幸福变化_产业桑基图三部门结构.csv,图表数据与口径,outputs/rq3_congo_case/rq3_congo_gdp_structure_continuous_2011_2025.csv,https://zwjaiuser-rgb.github.io/rq3_congo_sankey/,45条，三部门、15年，核对来源及估计状态列。
+三,刚果共和国,经济结构与幸福变化,研究问题三刚果共和国_经济结构与幸福变化_产业桑基图代理权重.csv,图表数据与口径,outputs/rq3_congo_case/rq3_congo_sankey_proxy_2011_2025.csv,https://zwjaiuser-rgb.github.io/rq3_congo_sankey/,225条节点、趋势、边等记录。线宽为产业归一化份额×民生指标基期指数。
+三,刚果共和国,经济结构与幸福变化,研究问题三刚果共和国_经济结构与幸福变化_产业桑基图字段说明.csv,图表数据与口径,outputs/rq3_congo_case/rq3_congo_data_dictionary_zh.csv,https://zwjaiuser-rgb.github.io/rq3_congo_sankey/,21条字段定义，覆盖年度宽表及相关口径。
+三,刚果共和国,经济结构与幸福变化,研究问题三刚果共和国_经济结构与幸福变化_产业桑基图年度趋势.csv,图表数据与口径,outputs/rq3_congo_case/rq3_congo_trend_2011_2025.csv,https://zwjaiuser-rgb.github.io/rq3_congo_sankey/,15年。项目GDP及幸福度在2013年缺失。不变价人均GDP来源WDI。
+三,刚果共和国与印度,幸福度分解指标,研究问题三刚果共和国与印度_幸福度分解指标_幸福度分解图参考.xlsx,项目摘录,WHR26_Data_Figure_2.1.xlsx,https://www.worldhappiness.report/,WHR Figure 2.1 回归分解指标摘录，列值为解释贡献分值。
+三,印度,就业结构与幸福变化,研究问题三印度_就业结构与幸福变化_地平线图.csv,Tableau输入,outputs/india_employment_2011_2025/印度_就业与幸福_Tableau长表_2011-2025.csv,https://api.worldbank.org/v2/country/IND/indicator/,150条，15年×10项。GDP和幸福度各缺2013年，8项就业指标齐全。
+三,印度,就业结构与幸福变化,研究问题三印度_就业结构与幸福变化_地平线图.twb,图表副本,印度地平线.twb,,连接路径已更新至本机归档CSV，迁移机器后可在Tableau重新定位数据源。
+三,印度,就业结构与幸福变化,研究问题三印度_就业结构与幸福变化_地平线图字段说明.csv,字段口径,outputs/india_employment_2011_2025/长表_字段说明.csv,,用于读取标准化变化、2011基期指数、连续段编号等字段。
+三,印度,就业结构与幸福变化,研究问题三印度_就业结构与幸福变化_地平线图就业原始序列.csv,WDI查询结果,outputs/india_employment_2011_2025/india_employment_2011_2025.csv,https://api.worldbank.org/v2/country/IND/indicator/,15年×8个ILO模型估计的就业指标，含参与率、就业结构与失业。
+三,印度,就业结构与幸福变化,研究问题三印度_就业结构与幸福变化_地平线图指标说明.csv,字段口径,outputs/india_employment_2011_2025/长表_指标说明.csv,https://api.worldbank.org/v2/country/IND/indicator/,逐指标含来源链接和限制。
+三,印度,就业结构与幸福变化,研究问题三印度_就业结构与幸福变化_百分比堆叠面积图.csv,公开图绑定数据,Flourish 百分比堆叠面积图 31045675 公开嵌入数据,https://flo.uri.sh/visualisation/31045675/embed,14年、9项指数。图中的堆叠份额来自指数之和，适合辅助观察展示构成。
+三,印度,就业结构与幸福变化,研究问题三印度_就业结构与幸福变化_百分比堆叠面积图指数计算底表.xlsx,计算底表,india_employment_2011_2025.xlsx,https://flo.uri.sh/visualisation/31045675/embed,第二页为2011基期的项目计算表，公开图版本的数据以同主题CSV为准。
+三,印度,经济指标与幸福变化,研究问题三印度_经济指标与幸福变化_花朵图.html,图表副本,india-flower-echarts.html,,使用已归档的同目录ECharts库。为每个指标显示首个可用年份基期100指数，径向尺度单独归一化。
+三,印度,经济指标与幸福变化,研究问题三印度_经济指标与幸福变化_花朵图原始指标来源与清洗表.csv,来源汇编,数据源总表.csv,,659条。含来源文件、代码、质量码、方法和备注。已转存为带BOM的UTF-8。
+三,印度,经济指标与幸福变化,研究问题三印度_经济指标与幸福变化_花朵图备选家庭债务报告.pdf,备选原始证据,india-家庭负债.pdf,https://data.rbi.org.in/,用于数据来源梳理。家庭债务没有纳入展示指标。
+三,印度,经济指标与幸福变化,研究问题三印度_经济指标与幸福变化_花朵图展示数据.csv,实际展示数据,india-flower-echarts.html,,14年×8项指标，来自页面内嵌原值。GDP和幸福度原始单位沿用项目记录。
+三,印度,经济指标与幸福变化,研究问题三印度_经济指标与幸福变化_花朵图年度宽表.csv,分析数据,印度_年度分析宽表_2011-2025.csv,,15年，含两种CPI基期的备选字段。
+三,印度,经济指标与幸福变化,研究问题三印度_经济指标与幸福变化_花朵图库依赖.js,运行依赖,echarts.min.js,,同目录HTML使用。
+三,印度,经济指标与幸福变化,研究问题三印度_经济指标与幸福变化_花朵图指标长表.csv,分析数据,印度_花朵图长表_2011-2025.csv,,165条。包含备选指标及旧版缩放字段。现版实际输入见展示数据CSV。
+三,印度,经济指标与幸福变化,研究问题三印度_经济指标与幸福变化_花朵图收入份额原始下载.zip,原始数据,WID_fulldataset_IN_25-11-2026_13_45_13 (1).zip,https://wid.world/data/,税前国民收入份额代码sptinc992j。前10%为p90p100，前1%为p99p100。
+三,印度,经济指标与幸福变化,研究问题三印度_经济指标与幸福变化_花朵图月度CPI原始下载.csv,原始数据,cpi_ruc_st_rn.csv,https://data.rbi.org.in/,"3,924条，数据流RBI:CPI_RUC_ST_RN(1.0)。保留地区、品类和基期。"
+三,印度,经济指标与幸福变化,研究问题三印度_经济指标与幸福变化_花朵图青年失业率项目原表.xlsx,项目输入,rq3_India.xlsx,https://api.worldbank.org/v2/country/IND/indicator/SL.UEM.1524.ZS,15年，来源表缺少外部系列代码。可将数值与就业扩展表WDI系列交叉核对。
+三,多国,GDP与幸福度背离,研究问题三多国_GDP与幸福度背离_代表国家候选对照.csv,分析辅助,rq3_country_cases_enriched.csv,,42条，含刚果共和国、印度和候选爱尔兰。分解相关字段须看来源列。

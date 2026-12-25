@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="印度人均 GDP 与幸福感的分化、转折和幸福度模型因素贡献分析。">
+  <link rel="icon" href="data:,">
+  <title>印度：增长之后，幸福感呢？</title>
+  <script src="../assets/echarts.min.js"></script>
+  <style>
+    :root { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; color: #202725; background: #f5f6f2; font-synthesis: none; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { width: min(1320px, calc(100% - 48px)); margin: 0 auto; padding: 38px 0 52px; }
+    .eyebrow { color: #b64b36; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; }
+    header { border-bottom: 1px solid #d8ddd6; padding-bottom: 25px; }
+    h1 { margin: 10px 0 8px; font-size: clamp(30px, 4vw, 48px); line-height: 1.12; font-weight: 680; }
+    .dek { max-width: 790px; margin: 0; color: #59635e; font-size: 16px; line-height: 1.75; }
+    .metrics { display: grid; grid-template-columns: repeat(3, 1fr); margin: 24px 0 34px; border-block: 1px solid #d8ddd6; }
+    .metric { padding: 18px 22px 17px 0; }
+    .metric + .metric { border-left: 1px solid #d8ddd6; padding-left: 22px; }
+    .metric strong { display: block; color: #b64b36; font-size: 29px; font-variant-numeric: tabular-nums; }
+    .metric span { display: block; margin-top: 3px; color: #59635e; font-size: 13px; }
+    .section-head { display: flex; align-items: end; justify-content: space-between; gap: 16px; margin: 0 0 14px; }
+    h2 { margin: 0; font-size: 20px; font-weight: 650; }
+    .section-head p { margin: 4px 0 0; color: #707a74; font-size: 13px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 34px; }
+    .panel { min-width: 0; border-top: 2px solid #29332f; padding-top: 13px; }
+    .panel.wide { grid-column: 1 / -1; }
+    .chart { height: 340px; width: 100%; }
+    .chart.tall { height: 390px; }
+    .note { border-top: 1px solid #d8ddd6; margin-top: 35px; padding-top: 17px; color: #69736d; font-size: 12px; line-height: 1.7; }
+    #status { margin-top: 12px; color: #778079; font-size: 12px; }
+    @media (max-width: 760px) {
+      main { width: calc(100% - 32px); padding-top: 26px; }
+      .metrics { grid-template-columns: 1fr; }
+      .metric, .metric + .metric { padding: 13px 0; border-left: 0; }
+      .metric + .metric { border-top: 1px solid #d8ddd6; }
+      .grid { grid-template-columns: 1fr; gap: 27px; }
+      .panel.wide { grid-column: auto; }
+      .chart { height: 310px; }
+      .chart.tall { height: 350px; }
+      .section-head { align-items: start; flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="eyebrow">India · Growth &amp; Well-being · 2011—2025</div>
+      <h1>经济在增长，幸福感为何没有同步？</h1>
+      <p class="dek">印度的人均 GDP 持续抬升，但生活评价先经历近十年的下行，随后才有所恢复。把时间趋势、跨国位置与幸福度模型的因素贡献放在一起，可以看清“增长不等于幸福”的边界，也看见反转发生的时间。</p>
+    </header>
+    <section class="metrics" aria-label="印度关键指标">
+      <div class="metric"><strong id="gdp-growth">—</strong><span>2011—2025 人均 GDP 指数变化（2011 = 100）</span></div>
+      <div class="metric"><strong id="happiness-low">—</strong><span id="low-label">幸福感低点</span></div>
+      <div class="metric"><strong id="happiness-recovery">—</strong><span>2019 低点至 2025 的幸福感变化</span></div>
+    </section>
+    <section class="grid">
+      <article class="panel wide">
+        <div class="section-head"><div><h2>增长与幸福感：两条不同步的轨迹</h2><p>基期标准化指数显示相对变化；幸福感使用独立右轴。断点代表原始数据没有该年。</p></div></div>
+        <div id="trend" class="chart tall" role="img" aria-label="印度 GDP 指数和年度幸福感的双轴时间序列"></div>
+      </article>
+      <article class="panel">
+        <div class="section-head"><div><h2>人均 GDP 与幸福感并非线性同行</h2><p>2024 年跨国横截面；印度以红色突出显示。</p></div></div>
+        <div id="scatter" class="chart" role="img" aria-label="2024 年各国人均 GDP 与幸福感散点图"></div>
+      </article>
+      <article class="panel">
+        <div class="section-head"><div><h2>幸福度模型把哪些因素计入评价？</h2><p>WHR 模型贡献值，不是调查比例，也不代表因果效应。</p></div></div>
+        <div id="drivers" class="chart" role="img" aria-label="印度 WHR 幸福度模型因素贡献分年图"></div>
+      </article>
+      <article class="panel wide">
+        <div class="section-head"><div><h2>生活条件并非同一方向变化</h2><p>健康预期寿命与幸福感年度走势；留白表示该指标缺失。</p></div></div>
+        <div id="health" class="chart"></div>
+      </article>
+    </section>
+    <div id="status">正在读取项目数据…</div>
+    <footer class="note">资料：项目整理的 rq3_country_cases_enriched.csv、rq3_economy.csv 及数据字典；WHR 因素贡献来自 World Happiness Report 2025 Figure 2.1。GDP 为原表 GDP_per_capita，字典未注明币种或价格口径；指数按 2011 年设为 100，仅说明相对变化。年度 Happiness 与 WHR 三年平均生活评价并非完全独立的两组观测。跨国散点只用于描述位置，不作因果解释。数据缺失 2013 年；健康预期寿命在 2022 年后缺失，WHR 因素贡献仅在 2019—2024 年可用。</footer>
+  </main>
+  <script>
+    const charts = ['trend', 'scatter', 'drivers', 'health'].map(id => echarts.init(document.getElementById(id)));
+    const colors = { gdp: '#24786e', happiness: '#c04f3a', health: '#5276a7', support: '#24786e', freedom: '#dc8651', life: '#6382a5', corruption: '#bd5544', generosity: '#ae9a4b', income: '#52635c' };
+    function parseCSV(text) {
+      const rows = []; let row = [], cell = '', quoted = false;
+      for (let i = 0; i < text.length; i++) {
+        const ch = text[i];
+        if (quoted && ch === '"' && text[i + 1] === '"') { cell += '"'; i++; }
+        else if (ch === '"') quoted = !quoted;
+        else if (ch === ',' && !quoted) { row.push(cell); cell = ''; }
+        else if ((ch === '\n' || ch === '\r') && !quoted) { if (ch === '\r' && text[i + 1] === '\n') i++; row.push(cell); if (row.some(v => v !== '')) rows.push(row); row = []; cell = ''; }
+        else cell += ch;
+      }
+      if (cell || row.length) { row.push(cell); rows.push(row); }
+      const headers = rows.shift().map(v => v.replace(/^\uFEFF/, ''));
+      return rows.map(values => Object.fromEntries(headers.map((key, i) => [key, values[i] ?? ''])));
+    }
+    const n = value => value === '' || value == null ? null : Number(value);
+    const axis = { axisLine: { lineStyle: { color: '#bdc6bf' } }, axisTick: { show: false }, axisLabel: { color: '#68736c' }, splitLine: { lineStyle: { color: '#e8ebe6' } } };
+    function draw(india, economy) {
+      const years = india.map(d => +d.Year), low = india.reduce((a, b) => +b.Happiness < +a.Happiness ? b : a);
+      const first = india[0], last = india[india.length - 1], delta = +last.Happiness - +low.Happiness;
+      document.getElementById('gdp-growth').textContent = `+${(n(last.GDP_Index_2011_100) - 100).toFixed(1)}%`;
+      document.getElementById('happiness-low').textContent = n(low.Happiness).toFixed(2);
+      document.getElementById('low-label').textContent = `幸福感低点 · ${low.Year} 年`;
+      document.getElementById('happiness-recovery').textContent = `${delta >= 0 ? '+' : ''}${delta.toFixed(2)} 分`;
+      charts[0].setOption({ color: [colors.gdp, colors.happiness], tooltip: { trigger: 'axis' }, legend: { top: 0, textStyle: { color: '#59635e' } }, grid: { left: 58, right: 58, top: 46, bottom: 48 }, xAxis: { ...axis, type: 'category', data: years, name: '年份', nameLocation: 'middle', nameGap: 30, boundaryGap: false }, yAxis: [{ ...axis, type: 'value', name: 'GDP 指数', min: 80, max: 210 }, { ...axis, type: 'value', name: '幸福感', min: 3, max: 5.5, splitLine: { show: false } }], series: [{ name: 'GDP 指数（2011=100）', type: 'line', data: india.map(d => n(d.GDP_Index_2011_100)), showSymbol: true, symbolSize: 7, connectNulls: false, lineStyle: { width: 3 }, itemStyle: { color: colors.gdp } }, { name: '年度幸福感', type: 'line', yAxisIndex: 1, data: india.map(d => n(d.Happiness)), showSymbol: true, symbolSize: 7, connectNulls: false, lineStyle: { width: 3 }, itemStyle: { color: colors.happiness }, markPoint: { symbolSize: 48, label: { formatter: '低点', color: '#fff', fontSize: 10 }, itemStyle: { color: colors.happiness }, data: [{ coord: [low.Year, n(low.Happiness)] }] } }] });
+      const latest = economy.filter(d => +d.Year === 2024 && n(d.Happiness) !== null && n(d.GDP_per_capita) !== null);
+      const peers = latest.filter(d => d.ISO3 !== 'IND').map(d => ({ name: d.Country, value: [n(d.GDP_per_capita), n(d.Happiness)] }));
+      const indiaPoint = latest.find(d => d.ISO3 === 'IND');
+      charts[1].setOption({ tooltip: { formatter: p => `${p.data.name}<br>人均 GDP：${Number(p.value[0]).toLocaleString()}<br>幸福感：${Number(p.value[1]).toFixed(2)}` }, grid: { left: 66, right: 20, top: 24, bottom: 56 }, xAxis: { ...axis, type: 'log', logBase: 10, name: '人均 GDP（原始口径，对数轴）', nameLocation: 'middle', nameGap: 34, min: 1000, axisLabel: { color: '#68736c', formatter: value => value >= 1000 ? `${value / 1000}k` : value } }, yAxis: { ...axis, type: 'value', name: '幸福感', min: 2, max: 8 }, series: [{ type: 'scatter', name: '其他国家', data: peers, symbolSize: 8, itemStyle: { color: '#aab5ad', opacity: 0.6 } }, { type: 'scatter', name: '印度', data: indiaPoint ? [{ name: indiaPoint.Country, value: [n(indiaPoint.GDP_per_capita), n(indiaPoint.Happiness)] }] : [], symbolSize: 15, itemStyle: { color: colors.happiness, borderColor: '#fff', borderWidth: 2 }, label: { show: true, formatter: '印度', position: 'right', color: colors.happiness, fontWeight: 700 } }] });
+      const whr = india.filter(d => n(d.WHR_Social_Support_Contribution) !== null);
+      const dimensions = [['WHR_Social_Support_Contribution', '社会支持', colors.support], ['WHR_Freedom_Contribution', '选择自由', colors.freedom], ['WHR_Health_Contribution', '健康预期', colors.health], ['WHR_Corruption_Contribution', '腐败感知', colors.corruption], ['WHR_Generosity_Contribution', '慷慨程度', colors.generosity], ['WHR_Log_GDP_Contribution', '对数 GDP', colors.income]];
+      charts[2].setOption({ color: dimensions.map(d => d[2]), tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' } }, legend: { bottom: 0, left: 'center', itemWidth: 9, itemHeight: 9, textStyle: { color: '#59635e', fontSize: 10 }, itemGap: 10 }, grid: { left: 42, right: 14, top: 22, bottom: 72 }, xAxis: { ...axis, type: 'value', max: 4.5 }, yAxis: { ...axis, type: 'category', data: whr.map(d => d.Year) }, series: dimensions.map(([key, name]) => ({ name, type: 'bar', stack: 'total', barMaxWidth: 24, data: whr.map(d => n(d[key])) })) });
+      charts[3].setOption({ color: [colors.health, colors.happiness], tooltip: { trigger: 'axis' }, legend: { top: 0, textStyle: { color: '#59635e' } }, grid: { left: 58, right: 58, top: 45, bottom: 48 }, xAxis: { ...axis, type: 'category', data: years, name: '年份', nameLocation: 'middle', nameGap: 30, boundaryGap: false }, yAxis: [{ ...axis, type: 'value', name: '健康预期寿命（年）', min: 54, max: 64 }, { ...axis, type: 'value', name: '幸福感', min: 3, max: 5.5, splitLine: { show: false } }], series: [{ name: '健康预期寿命', type: 'line', data: india.map(d => n(d.Healthy_Life_Expectancy)), connectNulls: false, showSymbol: true, symbolSize: 6, lineStyle: { width: 2.5 } }, { name: '年度幸福感', type: 'line', yAxisIndex: 1, data: india.map(d => n(d.Happiness)), connectNulls: false, showSymbol: true, symbolSize: 6, lineStyle: { width: 2.5 } }] });
+      document.getElementById('status').textContent = `已载入印度 ${india.length} 个年份和 ${latest.length} 个国家的 2024 年可比记录；2013 年无幸福度观测。`;
+    }
+    Promise.all([fetch('../data/rq3/rq3_country_cases_enriched.csv'), fetch('../data/rq3/rq3_economy.csv')]).then(async responses => {
+      if (responses.some(r => !r.ok)) throw new Error('无法读取 CSV。请从项目目录启动本地 HTTP 服务后打开本页。');
+      const [enrichedText, economyText] = await Promise.all(responses.map(r => r.text()));
+      const enriched = parseCSV(enrichedText), economy = parseCSV(economyText);
+      const india = enriched.filter(d => d.ISO3 === 'IND').sort((a, b) => +a.Year - +b.Year);
+      if (!india.length) throw new Error('数据中没有找到印度（ISO3=IND）。');
+      draw(india, economy);
+      window.addEventListener('resize', () => charts.forEach(chart => chart.resize()));
+    }).catch(error => { document.getElementById('status').textContent = error.message; });
+  </script>
+</body>
+</html>

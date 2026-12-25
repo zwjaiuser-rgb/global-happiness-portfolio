@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>刚果共和国：经济结构与幸福感</title>
+  <script src="../assets/echarts.min.js"></script>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+      color: #1e302d;
+      background: #f5f8f6;
+      font-synthesis: none;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    button, select { font: inherit; }
+    .page { max-width: 1480px; margin: 0 auto; padding: 24px 30px 20px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding-bottom: 18px; border-bottom: 1px solid #dbe4df; }
+    .eyebrow { margin: 0 0 5px; color: #62736f; font-size: 12px; }
+    h1 { margin: 0; color: #183e38; font-size: 25px; font-weight: 650; }
+    .subtitle { margin: 6px 0 0; color: #62736f; font-size: 13px; }
+    .controls { display: flex; align-items: center; gap: 9px; white-space: nowrap; }
+    .controls label { color: #526560; font-size: 13px; }
+    select, button { min-height: 38px; border: 1px solid #bdcdc7; border-radius: 4px; background: #fff; color: #25443e; padding: 7px 10px; }
+    select:focus-visible, button:focus-visible { outline: 2px solid #258478; outline-offset: 2px; }
+    button { cursor: pointer; }
+    button:hover { background: #eaf3f0; border-color: #6d9b91; }
+    .summary { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 850px; padding: 17px 0 18px; }
+    .summary-item { padding: 0 22px; border-right: 1px solid #dbe4df; }
+    .summary-item:first-child { padding-left: 0; }
+    .summary-item:last-child { border-right: 0; }
+    .summary-label { display: block; margin-bottom: 4px; color: #687974; font-size: 12px; }
+    .summary-value { display: block; color: #203f39; font-size: 21px; font-variant-numeric: tabular-nums; font-weight: 650; }
+    .summary-detail { display: block; margin-top: 3px; color: #71817c; font-size: 11px; }
+    .dashboard { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(330px, .9fr); gap: 26px; align-items: start; }
+    .panel { min-width: 0; }
+    .panel-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 11px 0 9px; border-top: 2px solid #244c44; }
+    h2 { margin: 0; color: #25443e; font-size: 16px; font-weight: 650; }
+    .panel-meta { color: #71817c; font-size: 11px; text-align: right; }
+    .caution { margin: 0 0 3px; color: #8b5c2e; font-size: 12px; line-height: 1.6; }
+    #sankey { width: 100%; height: 520px; }
+    #trend { width: 100%; height: 335px; }
+    .trend-note { margin: 2px 0 0; color: #71817c; font-size: 11px; line-height: 1.65; }
+    .source-line { margin-top: 16px; padding-top: 11px; border-top: 1px solid #dbe4df; color: #71817c; font-size: 11px; line-height: 1.65; }
+    .source-line a { color: #286c61; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+    #status { margin-top: 8px; color: #71817c; font-size: 12px; }
+    @media (max-width: 900px) {
+      .page { padding: 18px 20px; }
+      .dashboard { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+      #sankey { height: 470px; }
+      #trend { height: 300px; }
+    }
+    @media (max-width: 560px) {
+      .page { padding: 16px 14px; }
+      .topbar { align-items: flex-start; flex-direction: column; gap: 14px; }
+      h1 { font-size: 21px; }
+      .summary { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 12px; padding: 14px 0; }
+      .summary-item { padding: 0 10px; }
+      .summary-value { font-size: 17px; }
+      .summary-detail { font-size: 10px; }
+      .summary-item:nth-child(2) { border-right: 0; }
+      .summary-item:last-child { grid-column: 1 / -1; padding-left: 0; }
+      .panel-head { align-items: flex-start; flex-direction: column; gap: 4px; }
+      .panel-meta { text-align: left; }
+      #sankey { height: 440px; }
+      #trend { height: 280px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">刚果共和国 · 描述性分析</p>
+        <h1>经济指标下行，幸福感端点上升</h1>
+        <p class="subtitle">2011–2025 年经济结构、民生代理指标与生活评价</p>
+      </div>
+      <div class="controls">
+        <label for="year">查看年份</label>
+        <select id="year" aria-label="选择年份"></select>
+        <button id="play" type="button" aria-label="播放年份变化">▶ 播放</button>
+      </div>
+    </header>
+
+    <section class="summary" aria-label="2011 到 2025 年端点比较">
+      <div class="summary-item">
+        <span class="summary-label">实际人均 GDP</span>
+        <strong class="summary-value" id="gdp-change">—</strong>
+        <span class="summary-detail">2011–2025 · 2015 年不变美元</span>
+      </div>
+      <div class="summary-item">
+        <span class="summary-label">幸福度指数</span>
+        <strong class="summary-value" id="happiness-index">—</strong>
+        <span class="summary-detail" id="happiness-detail">2011 = 100</span>
+      </div>
+      <div class="summary-item">
+        <span class="summary-label">解读边界</span>
+        <strong class="summary-value" style="font-size:16px">端点方向相反</strong>
+        <span class="summary-detail">年度波动明显，不代表因果关系</span>
+      </div>
+    </section>
+
+    <div class="dashboard">
+      <section class="panel" aria-labelledby="sankey-title">
+        <div class="panel-head">
+          <h2 id="sankey-title">经济结构到民生结果的假设路径</h2>
+          <span class="panel-meta" id="selected-year-label">—</span>
+        </div>
+        <p class="caution">连线采用固定归一化权重，仅表示待讨论的关系假设；不表示真实资金、就业贡献或因果权重。节点数字为该年指标。</p>
+        <div id="sankey" role="img" aria-label="经济结构、民生代理指标和幸福度之间的假设关系桑基图"></div>
+      </section>
+
+      <section class="panel" aria-labelledby="trend-title">
+        <div class="panel-head">
+          <h2 id="trend-title">人均 GDP 与幸福度指数</h2>
+          <span class="panel-meta">2011 = 100</span>
+        </div>
+        <div id="trend" role="img" aria-label="2011 至 2025 年人均 GDP 和幸福度指数趋势"></div>
+        <p class="trend-note">GDP 使用世界银行实际人均 GDP（2015 年不变美元）。幸福度 2013 年原始值缺失，图中以 2012、2014 年线性插值，仅用于连接年度趋势，桑基图节点会标注该年为插值。</p>
+      </section>
+    </div>
+
+    <footer class="source-line">
+      来源：项目整理的幸福度年度序列；World Bank WDI 人均 GDP、产业增加值占比、政府最终消费、就业人口比率及家庭最终消费支出。家庭消费支出仅作为购买力代理，不等同于家庭可支配收入。工业增加值包含油气相关活动。<br>
+      <a href="https://api.worldbank.org/v2/country/COG/indicator/NV.AGR.TOTL.ZS?date=2011:2025&amp;format=json" target="_blank" rel="noreferrer">农业增加值</a> ·
+      <a href="https://api.worldbank.org/v2/country/COG/indicator/NV.IND.TOTL.ZS?date=2011:2025&amp;format=json" target="_blank" rel="noreferrer">工业增加值</a> ·
+      <a href="https://api.worldbank.org/v2/country/COG/indicator/NV.SRV.TOTL.ZS?date=2011:2025&amp;format=json" target="_blank" rel="noreferrer">服务业增加值</a> ·
+      <a href="https://api.worldbank.org/v2/country/COG/indicator/NE.CON.GOVT.ZS?date=2011:2025&amp;format=json" target="_blank" rel="noreferrer">政府最终消费</a> ·
+      <a href="https://api.worldbank.org/v2/country/COG/indicator/SL.EMP.TOTL.SP.ZS?date=2011:2025&amp;format=json" target="_blank" rel="noreferrer">就业人口比率</a> ·
+      <a href="https://api.worldbank.org/v2/country/COG/indicator/NE.CON.PRVT.PC.KD?date=2011:2025&amp;format=json" target="_blank" rel="noreferrer">家庭人均消费</a>
+    </footer>
+    <div id="status" role="status">正在载入数据…</div>
+  </main>
+
+  <script>
+    const DATA = {
+      trend: '../data/rq3/congo/rq3_congo_trend_2011_2025.csv',
+      sectors: '../data/rq3/congo/rq3_congo_gdp_structure_continuous_2011_2025.csv'
+    };
+    const colors = {
+      agriculture: '#258477', industry: '#477e9d', services: '#bf8745',
+      government: '#3a8275', employment: '#d16d54', household: '#a78a37', happiness: '#b34f49',
+      grid: '#e5ece8', text: '#536560', muted: '#7a8984'
+    };
+    const sectorNodes = [
+      { id: 'agriculture', title: '农业增加值', component: 'Agriculture', color: colors.agriculture },
+      { id: 'industry', title: '工业增加值（含油气）', component: 'Industry including oil', color: colors.industry },
+      { id: 'services', title: '服务业增加值', component: 'Services', color: colors.services }
+    ];
+    const middleNodes = [
+      { id: 'government', title: '政府最终消费', field: 'Government_Consumption_pct_GDP', format: value => `${value.toFixed(1)}% GDP`, color: colors.government },
+      { id: 'employment', title: '就业人口比率（15+）', field: 'Employment_Rate_15plus_pct', format: value => `${value.toFixed(1)}%`, color: colors.employment },
+      { id: 'household', title: '家庭人均消费', field: 'Household_Consumption_Per_Capita_2015_USD', format: value => `$${Math.round(value).toLocaleString()} / 人`, color: colors.household }
+    ];
+    const happinessNode = { id: 'happiness', title: '幸福度评分', color: colors.happiness };
+    const yearSelect = document.getElementById('year');
+    const statusEl = document.getElementById('status');
+    const sankeyChart = echarts.init(document.getElementById('sankey'));
+    const trendChart = echarts.init(document.getElementById('trend'));
+    let trendRows = [];
+    let sectorRows = [];
+    let years = [];
+    let timer = null;
+
+    function parseCsv(text) {
+      const records = [];
+      let row = [];
+      let field = '';
+      let quoted = false;
+      for (let i = 0; i < text.length; i += 1) {
+        const ch = text[i];
+        if (quoted) {
+          if (ch === '"' && text[i + 1] === '"') { field += '"'; i += 1; }
+          else if (ch === '"') quoted = false;
+          else field += ch;
+        } else if (ch === '"') quoted = true;
+        else if (ch === ',') { row.push(field); field = ''; }
+        else if (ch === '\n') { row.push(field.replace(/\r$/, '')); records.push(row); row = []; field = ''; }
+        else field += ch;
+      }
+      if (field.length || row.length) { row.push(field.replace(/\r$/, '')); records.push(row); }
+      const headers = records.shift() || [];
+      return records.filter(record => record.length === headers.length).map(record =>
+        Object.fromEntries(headers.map((header, index) => [header, record[index]]))
+      );
+    }
+
+    function number(value) {
+      if (value === '' || value == null) return null;
+      const parsed = Number(value);
+      return Number.isFinite(parsed) ? parsed : null;
+    }
+
+    function interpolateHappiness(rows) {
+      const row2012 = rows.find(row => Number(row.Year) === 2012);
+      const row2014 = rows.find(row => Number(row.Year) === 2014);
+      const row2013 = rows.find(row => Number(row.Year) === 2013);
+      if (!row2013 || number(row2013.Happiness_Score) !== null) return;
+      const a = number(row2012?.Happiness_Score);
+      const b = number(row2014?.Happiness_Score);
+      if (a !== null && b !== null) {
+        row2013.Happiness_Score = String((a + b) / 2);
+        row2013.Happiness_Interpolated = 'true';
+      }
+    }
+
+    function trendScore(row) {
+      const score = number(row.Happiness_Score);
+      return score === null ? null : (score / 3.82) * 100;
+    }
+
+    function metricByYear(year) {
+      const trend = trendRows.find(row => Number(row.Year) === year);
+      const sectors = sectorRows.filter(row => Number(row.Year) === year);
+      const sectorValues = Object.fromEntries(sectors.map(row => [row.Component, number(row.Value)]));
+      const happiness = number(trend?.Happiness_Score);
+      return { trend, sectorValues, happiness };
+    }
+
+    function renderSankey(year) {
+      const { trend, sectorValues, happiness } = metricByYear(year);
+      const labels = {};
+      sectorNodes.forEach(node => {
+        const value = sectorValues[node.component];
+        labels[node.id] = { title: node.title, value: value === null ? '缺少数据' : `${value.toFixed(1)}% GDP` };
+      });
+      middleNodes.forEach(node => {
+        const value = number(trend?.[node.field]);
+        labels[node.id] = { title: node.title, value: value === null ? '缺少数据' : node.format(value) };
+      });
+      const interp = trend?.Happiness_Interpolated === 'true';
+      labels[happinessNode.id] = {
+        title: happinessNode.title,
+        value: happiness === null ? '缺少数据' : `${happiness.toFixed(2)} / 10${interp ? '（插值）' : ''}`
+      };
+
+      const nodes = [
+        ...sectorNodes.map(node => ({ name: node.id, itemStyle: { color: node.color } })),
+        ...middleNodes.map(node => ({ name: node.id, itemStyle: { color: node.color } })),
+        { name: happinessNode.id, itemStyle: { color: happinessNode.color } }
+      ];
+      const links = [];
+      sectorNodes.forEach(sector => middleNodes.forEach(middle => {
+        links.push({ source: sector.id, target: middle.id, value: 1 / 3, lineStyle: { color: sector.color, opacity: 0.27 } });
+      }));
+      middleNodes.forEach(middle => links.push({
+        source: middle.id, target: happinessNode.id, value: 1,
+        lineStyle: { color: middle.color, opacity: 0.42 }
+      }));
+
+      sankeyChart.setOption({
+        animationDuration: 450,
+        tooltip: {
+          trigger: 'item',
+          backgroundColor: '#fff', borderColor: '#cbd8d2', borderWidth: 1,
+          textStyle: { color: '#263d38', fontSize: 12 },
+          formatter: params => {
+            if (params.dataType === 'edge') return `关系假设：${labels[params.data.source]?.title || params.data.source} → ${labels[params.data.target]?.title || params.data.target}<br>固定归一化权重，不代表实际流量或因果强度`;
+            const info = labels[params.data.name];
+            return `${info.title}<br>${year} 年：${info.value}`;
+          }
+        },
+        series: [{
+          type: 'sankey',
+          orient: 'horizontal',
+          data: nodes,
+          links,
+          left: 12, right: 126, top: 15, bottom: 16,
+          nodeWidth: 15, nodeGap: 25,
+          nodeAlign: 'justify',
+          layoutIterations: 48,
+          draggable: false,
+          emphasis: { focus: 'adjacency' },
+          lineStyle: { curveness: 0.48 },
+          itemStyle: { borderWidth: 0, borderRadius: 2 },
+          label: {
+            color: '#334d47', fontSize: 11, lineHeight: 16,
+            distance: 7, width: 118, overflow: 'truncate',
+            formatter: params => {
+              const info = labels[params.data.name];
+              return info ? `${info.title}\n${info.value}` : params.data.name;
+            }
+          }
+        }]
+      }, true);
+      document.getElementById('selected-year-label').textContent = `${year} 年节点指标`;
+    }
+
+    function renderTrend(activeYear) {
+      const xYears = trendRows.map(row => Number(row.Year));
+      const gdp = trendRows.map(row => number(row.GDP_WDI_Index_2011_100));
+      const happiness = trendRows.map(row => {
+        const score = number(row.Happiness_Score);
+        return score === null ? null : (score / 3.82) * 100;
+      });
+      const activePoint = [{ xAxis: activeYear }];
+      trendChart.setOption({
+        animationDuration: 350,
+        color: [colors.industry, colors.happiness],
+        grid: { left: 49, right: 18, top: 27, bottom: 37 },
+        legend: { top: 0, right: 4, itemWidth: 12, itemHeight: 8, textStyle: { color: colors.text, fontSize: 11 } },
+        tooltip: {
+          trigger: 'axis', axisPointer: { type: 'line', lineStyle: { color: '#70837c', type: 'dashed' } },
+          backgroundColor: '#fff', borderColor: '#cbd8d2', borderWidth: 1,
+          textStyle: { color: '#263d38', fontSize: 12 },
+          formatter: params => {
+            const year = Number(params[0]?.axisValue);
+            const row = trendRows.find(item => Number(item.Year) === year);
+            const h = number(row?.Happiness_Score);
+            const hLabel = h === null ? '缺少' : `${(h / 3.82 * 100).toFixed(1)}${row.Happiness_Interpolated === 'true' ? '（插值）' : ''}`;
+            return `${year} 年<br>实际人均 GDP：${number(row?.GDP_per_capita_WDI_constant_2015_USD)?.toLocaleString('en-US', { maximumFractionDigits: 0 })} 美元<br>GDP 指数：${number(row?.GDP_WDI_Index_2011_100)?.toFixed(1)}<br>幸福度指数：${hLabel}`;
+          }
+        },
+        xAxis: {
+          type: 'category', data: xYears, boundaryGap: false,
+          axisLine: { lineStyle: { color: '#bccbc5' } }, axisTick: { show: false },
+          axisLabel: { color: colors.muted, fontSize: 10, interval: 1 },
+          axisPointer: { label: { show: false } }
+        },
+        yAxis: {
+          type: 'value', min: 60, max: 150, interval: 30,
+          name: '指数', nameTextStyle: { color: colors.muted, fontSize: 10, padding: [0, 0, 0, -4] },
+          axisLine: { show: false }, axisTick: { show: false }, axisLabel: { color: colors.muted, fontSize: 10 },
+          splitLine: { lineStyle: { color: colors.grid } }
+        },
+        series: [
+          {
+            name: '实际人均 GDP', type: 'line', data: gdp, showSymbol: true, symbolSize: 5,
+            lineStyle: { width: 2.5 }, itemStyle: { color: colors.industry }, connectNulls: false,
+            markLine: { silent: true, symbol: 'none', lineStyle: { color: '#7f908a', type: 'dashed', width: 1 }, label: { show: false }, data: activePoint }
+          },
+          {
+            name: '幸福度', type: 'line', data: happiness, showSymbol: true, symbolSize: 5,
+            lineStyle: { width: 2.5 }, itemStyle: { color: colors.happiness }, connectNulls: true
+          }
+        ]
+      }, true);
+    }
+
+    function selectYear(year) {
+      const selected = Number(year);
+      yearSelect.value = String(selected);
+      renderSankey(selected);
+      renderTrend(selected);
+    }
+
+    function updateSummary() {
+      const start = trendRows.find(row => Number(row.Year) === 2011);
+      const end = trendRows.find(row => Number(row.Year) === 2025);
+      const gdpStart = number(start?.GDP_per_capita_WDI_constant_2015_USD);
+      const gdpEnd = number(end?.GDP_per_capita_WDI_constant_2015_USD);
+      const hStart = number(start?.Happiness_Score);
+      const hEnd = number(end?.Happiness_Score);
+      document.getElementById('gdp-change').textContent = `${((gdpEnd / gdpStart - 1) * 100).toFixed(1)}%`;
+      document.getElementById('happiness-index').textContent = (hEnd / hStart * 100).toFixed(1);
+      document.getElementById('happiness-detail').textContent = `2011 = 100 · 评分 ${hStart.toFixed(2)} → ${hEnd.toFixed(2)}`;
+    }
+
+    async function init() {
+      try {
+        const responses = await Promise.all([fetch(DATA.trend), fetch(DATA.sectors)]);
+        if (responses.some(response => !response.ok)) throw new Error('数据文件读取失败，请通过本地 HTTP 服务打开此页面。');
+        const [trendText, sectorText] = await Promise.all(responses.map(response => response.text()));
+        trendRows = parseCsv(trendText);
+        sectorRows = parseCsv(sectorText);
+        interpolateHappiness(trendRows);
+        years = trendRows.map(row => Number(row.Year)).sort((a, b) => a - b);
+        years.forEach(year => yearSelect.add(new Option(String(year), String(year))));
+        yearSelect.addEventListener('change', () => { stopPlayback(); selectYear(yearSelect.value); });
+        document.getElementById('play').addEventListener('click', () => {
+          if (timer) { stopPlayback(); return; }
+          document.getElementById('play').textContent = 'Ⅱ 暂停';
+          timer = setInterval(() => {
+            const current = years.indexOf(Number(yearSelect.value));
+            selectYear(years[(current + 1) % years.length]);
+          }, 1250);
+        });
+        trendChart.on('click', params => {
+          if (params.componentType === 'series' && Number.isInteger(params.dataIndex) && years[params.dataIndex] !== undefined) {
+            stopPlayback();
+            selectYear(years[params.dataIndex]);
+          }
+        });
+        updateSummary();
+        selectYear(years[0]);
+        statusEl.textContent = `已载入 ${trendRows.length} 个年份和 ${sectorRows.length} 条产业结构记录。选择年份可查看对应节点指标。`;
+        window.addEventListener('resize', () => { sankeyChart.resize(); trendChart.resize(); });
+      } catch (error) {
+        statusEl.textContent = error.message;
+        console.error(error);
+      }
+    }
+
+    function stopPlayback() {
+      if (timer) clearInterval(timer);
+      timer = null;
+      document.getElementById('play').textContent = '▶ 播放';
+    }
+
+    init();
+  </script>
+</body>
+</html>

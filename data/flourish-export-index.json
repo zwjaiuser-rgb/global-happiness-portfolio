@@ -1,0 +1,17 @@
+[
+  {
+    "visualisation": 31216508,
+    "embed": "https://flo.uri.sh/visualisation/31216508/embed",
+    "exports": [
+      {
+        "file": "data/rq1/rankings-final-captions.csv",
+        "rows": 6
+      },
+      {
+        "file": "data/rq1/rankings-final.csv",
+        "rows": 167
+      }
+    ],
+    "date_columns": null
+  }
+]

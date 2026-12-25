@@ -1,0 +1,2117 @@
+﻿Country,ISO3,Year,Happiness,Region
+Afghanistan,AFG,2011,4.258,Asia
+Afghanistan,AFG,2012,4.04,Asia
+Afghanistan,AFG,2014,3.575,Asia
+Afghanistan,AFG,2015,3.36,Asia
+Afghanistan,AFG,2016,3.794,Asia
+Afghanistan,AFG,2017,3.632,Asia
+Afghanistan,AFG,2018,3.203,Asia
+Afghanistan,AFG,2019,2.5669,Asia
+Afghanistan,AFG,2020,2.523,Asia
+Afghanistan,AFG,2021,2.404,Asia
+Afghanistan,AFG,2022,1.859,Asia
+Afghanistan,AFG,2023,1.721,Asia
+Afghanistan,AFG,2024,1.364,Asia
+Afghanistan,AFG,2025,1.446,
+Albania,ALB,2011,5.134,Europe
+Albania,ALB,2012,5.55,Europe
+Albania,ALB,2014,4.959,Europe
+Albania,ALB,2015,4.655,Europe
+Albania,ALB,2016,4.644,Europe
+Albania,ALB,2017,4.586,Europe
+Albania,ALB,2018,4.719,Europe
+Albania,ALB,2019,4.8827,Europe
+Albania,ALB,2020,5.117,Europe
+Albania,ALB,2021,5.199,Europe
+Albania,ALB,2022,5.277,Europe
+Albania,ALB,2023,5.304,Europe
+Albania,ALB,2024,5.411,Europe
+Albania,ALB,2025,5.662,Europe
+Algeria,DZA,2011,5.368,Africa
+Algeria,DZA,2012,5.422,Africa
+Algeria,DZA,2014,5.605,Africa
+Algeria,DZA,2015,6.355,Africa
+Algeria,DZA,2016,5.872,Africa
+Algeria,DZA,2017,5.295,Africa
+Algeria,DZA,2018,5.211,Africa
+Algeria,DZA,2019,5.0051,Africa
+Algeria,DZA,2020,4.887,Africa
+Algeria,DZA,2021,5.122,Africa
+Algeria,DZA,2022,5.329,Africa
+Algeria,DZA,2023,5.364,Africa
+Algeria,DZA,2024,5.571,Africa
+Algeria,DZA,2025,5.714,Africa
+Angola,AGO,2011,4.178,Africa
+Angola,AGO,2012,5.589,Africa
+Angola,AGO,2014,4.033,Africa
+Angola,AGO,2015,3.866,Africa
+Angola,AGO,2016,3.795,Africa
+Angola,AGO,2017,3.795,Africa
+Argentina,ARG,2011,6.242,South America
+Argentina,ARG,2012,6.562,South America
+Argentina,ARG,2014,6.574,South America
+Argentina,ARG,2015,6.65,South America
+Argentina,ARG,2016,6.599,South America
+Argentina,ARG,2017,6.388,South America
+Argentina,ARG,2018,6.086,South America
+Argentina,ARG,2019,5.9747,South America
+Argentina,ARG,2020,5.929,South America
+Argentina,ARG,2021,5.967,South America
+Argentina,ARG,2022,6.024,South America
+Argentina,ARG,2023,6.188,South America
+Argentina,ARG,2024,6.397,South America
+Argentina,ARG,2025,6.43,South America
+Armenia,ARM,2011,4.474,Asia
+Armenia,ARM,2012,4.316,Asia
+Armenia,ARM,2014,4.35,Asia
+Armenia,ARM,2015,4.36,Asia
+Armenia,ARM,2016,4.376,Asia
+Armenia,ARM,2017,4.321,Asia
+Armenia,ARM,2018,4.559,Asia
+Armenia,ARM,2019,4.6768,Asia
+Armenia,ARM,2020,5.283,Asia
+Armenia,ARM,2021,5.399,Asia
+Armenia,ARM,2022,5.342,Asia
+Armenia,ARM,2023,5.455,Asia
+Armenia,ARM,2024,5.494,Asia
+Armenia,ARM,2025,5.584,Asia
+Australia,AUS,2011,7.345,Oceania
+Australia,AUS,2012,7.35,Oceania
+Australia,AUS,2014,7.284,Oceania
+Australia,AUS,2015,7.313,Oceania
+Australia,AUS,2016,7.284,Oceania
+Australia,AUS,2017,7.272,Oceania
+Australia,AUS,2018,7.228,Oceania
+Australia,AUS,2019,7.2228,Oceania
+Australia,AUS,2020,7.183,Oceania
+Australia,AUS,2021,7.162,Oceania
+Australia,AUS,2022,7.095,Oceania
+Australia,AUS,2023,7.057,Oceania
+Australia,AUS,2024,6.974,Oceania
+Australia,AUS,2025,6.916,Oceania
+Austria,AUT,2011,7.227,Europe
+Austria,AUT,2012,7.369,Europe
+Austria,AUT,2014,7.2,Europe
+Austria,AUT,2015,7.119,Europe
+Austria,AUT,2016,7.006,Europe
+Austria,AUT,2017,7.139,Europe
+Austria,AUT,2018,7.246,Europe
+Austria,AUT,2019,7.2942,Europe
+Austria,AUT,2020,7.268,Europe
+Austria,AUT,2021,7.163,Europe
+Austria,AUT,2022,7.097,Europe
+Austria,AUT,2023,6.905,Europe
+Austria,AUT,2024,6.81,Europe
+Austria,AUT,2025,6.845,Europe
+Azerbaijan,AZE,2011,4.582,Asia
+Azerbaijan,AZE,2012,4.604,Asia
+Azerbaijan,AZE,2014,5.212,Asia
+Azerbaijan,AZE,2015,5.291,Asia
+Azerbaijan,AZE,2016,5.234,Asia
+Azerbaijan,AZE,2017,5.201,Asia
+Azerbaijan,AZE,2018,5.208,Asia
+Azerbaijan,AZE,2019,5.1648,Asia
+Azerbaijan,AZE,2020,5.171,Asia
+Azerbaijan,AZE,2021,5.173,Asia
+Azerbaijan,AZE,2023,4.893,Asia
+Azerbaijan,AZE,2024,4.875,Asia
+Azerbaijan,AZE,2025,4.993,Asia
+Bahrain,BHR,2011,5.568,Asia
+Bahrain,BHR,2012,5.312,Asia
+Bahrain,BHR,2014,5.96,Asia
+Bahrain,BHR,2015,6.218,Asia
+Bahrain,BHR,2016,6.087,Asia
+Bahrain,BHR,2017,6.105,Asia
+Bahrain,BHR,2018,6.199,Asia
+Bahrain,BHR,2019,6.2273,Asia
+Bahrain,BHR,2020,6.647,Asia
+Bahrain,BHR,2021,6.647,Asia
+Bahrain,BHR,2022,6.173,Asia
+Bahrain,BHR,2023,5.959,Asia
+Bahrain,BHR,2024,6.03,Asia
+Bahrain,BHR,2025,6.254,Asia
+Bangladesh,BGD,2011,4.807,Asia
+Bangladesh,BGD,2012,4.804,Asia
+Bangladesh,BGD,2014,4.694,Asia
+Bangladesh,BGD,2015,4.643,Asia
+Bangladesh,BGD,2016,4.608,Asia
+Bangladesh,BGD,2017,4.5,Asia
+Bangladesh,BGD,2018,4.456,Asia
+Bangladesh,BGD,2019,4.8328,Asia
+Bangladesh,BGD,2020,5.025,Asia
+Bangladesh,BGD,2021,5.155,Asia
+Bangladesh,BGD,2022,4.282,Asia
+Bangladesh,BGD,2023,3.886,Asia
+Bangladesh,BGD,2024,3.851,Asia
+Bangladesh,BGD,2025,4.319,Asia
+Belarus,BLR,2011,5.566,Europe
+Belarus,BLR,2012,5.504,Europe
+Belarus,BLR,2014,5.813,Europe
+Belarus,BLR,2015,5.802,Europe
+Belarus,BLR,2016,5.569,Europe
+Belarus,BLR,2017,5.483,Europe
+Belarus,BLR,2018,5.323,Europe
+Belarus,BLR,2019,5.5399,Europe
+Belarus,BLR,2020,5.534,Europe
+Belarus,BLR,2021,5.821,Europe
+Belgium,BEL,2011,7.113,Europe
+Belgium,BEL,2012,6.967,Europe
+Belgium,BEL,2014,6.937,Europe
+Belgium,BEL,2015,6.929,Europe
+Belgium,BEL,2016,6.891,Europe
+Belgium,BEL,2017,6.927,Europe
+Belgium,BEL,2018,6.923,Europe
+Belgium,BEL,2019,6.8635,Europe
+Belgium,BEL,2020,6.834,Europe
+Belgium,BEL,2021,6.805,Europe
+Belgium,BEL,2022,6.859,Europe
+Belgium,BEL,2023,6.894,Europe
+Belgium,BEL,2024,6.91,Europe
+Belgium,BEL,2025,6.926,Europe
+Belize,BLZ,2011,6.451,North America
+Belize,BLZ,2015,5.956,North America
+Belize,BLZ,2016,5.956,North America
+Belize,BLZ,2017,5.956,North America
+Belize,BLZ,2024,6.711,North America
+Belize,BLZ,2025,6.711,North America
+Benin,BEN,2011,3.493,Africa
+Benin,BEN,2012,3.528,Africa
+Benin,BEN,2014,3.34,Africa
+Benin,BEN,2015,3.484,Africa
+Benin,BEN,2016,3.657,Africa
+Benin,BEN,2017,4.141,Africa
+Benin,BEN,2018,4.883,Africa
+Benin,BEN,2019,5.216,Africa
+Benin,BEN,2020,5.045,Africa
+Benin,BEN,2021,4.623,Africa
+Benin,BEN,2022,4.374,Africa
+Benin,BEN,2023,4.377,Africa
+Benin,BEN,2024,4.357,Africa
+Benin,BEN,2025,4.393,Africa
+Bhutan,BTN,2014,5.253,Asia
+Bhutan,BTN,2015,5.196,Asia
+Bhutan,BTN,2016,5.011,Asia
+Bhutan,BTN,2017,5.082,Asia
+Bhutan,BTN,2018,5.082,Asia
+Bolivia,BOL,2011,5.633,South America
+Bolivia,BOL,2012,5.857,South America
+Bolivia,BOL,2014,5.89,South America
+Bolivia,BOL,2015,5.822,South America
+Bolivia,BOL,2016,5.823,South America
+Bolivia,BOL,2017,5.752,South America
+Bolivia,BOL,2018,5.779,South America
+Bolivia,BOL,2019,5.7475,South America
+Bolivia,BOL,2020,5.716,South America
+Bolivia,BOL,2021,5.6,South America
+Bolivia,BOL,2022,5.684,South America
+Bolivia,BOL,2023,5.784,South America
+Bolivia,BOL,2024,5.868,South America
+Bolivia,BOL,2025,5.835,South America
+Bosnia and Herzegovina,BIH,2011,4.857,Europe
+Bosnia and Herzegovina,BIH,2012,4.813,Europe
+Bosnia and Herzegovina,BIH,2014,4.949,Europe
+Bosnia and Herzegovina,BIH,2015,5.163,Europe
+Bosnia and Herzegovina,BIH,2016,5.182,Europe
+Bosnia and Herzegovina,BIH,2017,5.129,Europe
+Bosnia and Herzegovina,BIH,2018,5.386,Europe
+Bosnia and Herzegovina,BIH,2019,5.6741,Europe
+Bosnia and Herzegovina,BIH,2020,5.813,Europe
+Bosnia and Herzegovina,BIH,2021,5.768,Europe
+Bosnia and Herzegovina,BIH,2022,5.633,Europe
+Bosnia and Herzegovina,BIH,2023,5.877,Europe
+Bosnia and Herzegovina,BIH,2024,6.136,Europe
+Bosnia and Herzegovina,BIH,2025,6.381,Europe
+Botswana,BWA,2011,4.581,Africa
+Botswana,BWA,2012,3.97,Africa
+Botswana,BWA,2014,4.332,Africa
+Botswana,BWA,2015,3.974,Africa
+Botswana,BWA,2016,3.766,Africa
+Botswana,BWA,2017,3.59,Africa
+Botswana,BWA,2018,3.488,Africa
+Botswana,BWA,2019,3.4789,Africa
+Botswana,BWA,2020,3.467,Africa
+Botswana,BWA,2021,3.471,Africa
+Botswana,BWA,2022,3.435,Africa
+Botswana,BWA,2023,3.383,Africa
+Botswana,BWA,2024,3.438,Africa
+Botswana,BWA,2025,3.464,Africa
+Brazil,BRA,2011,6.697,South America
+Brazil,BRA,2012,6.849,South America
+Brazil,BRA,2014,6.983,South America
+Brazil,BRA,2015,6.952,South America
+Brazil,BRA,2016,6.635,South America
+Brazil,BRA,2017,6.419,South America
+Brazil,BRA,2018,6.3,South America
+Brazil,BRA,2019,6.3756,South America
+Brazil,BRA,2020,6.33,South America
+Brazil,BRA,2021,6.293,South America
+Brazil,BRA,2022,6.125,South America
+Brazil,BRA,2023,6.272,South America
+Brazil,BRA,2024,6.494,South America
+Brazil,BRA,2025,6.634,South America
+Bulgaria,BGR,2011,3.889,Europe
+Bulgaria,BGR,2012,3.981,Europe
+Bulgaria,BGR,2014,4.218,Europe
+Bulgaria,BGR,2015,4.217,Europe
+Bulgaria,BGR,2016,4.714,Europe
+Bulgaria,BGR,2017,4.933,Europe
+Bulgaria,BGR,2018,5.011,Europe
+Bulgaria,BGR,2019,5.1015,Europe
+Bulgaria,BGR,2020,5.266,Europe
+Bulgaria,BGR,2021,5.371,Europe
+Bulgaria,BGR,2022,5.466,Europe
+Bulgaria,BGR,2023,5.463,Europe
+Bulgaria,BGR,2024,5.554,Europe
+Bulgaria,BGR,2025,5.703,Europe
+Burkina Faso,BFA,2011,3.926,Africa
+Burkina Faso,BFA,2012,4.259,Africa
+Burkina Faso,BFA,2014,3.587,Africa
+Burkina Faso,BFA,2015,3.739,Africa
+Burkina Faso,BFA,2016,4.032,Africa
+Burkina Faso,BFA,2017,4.424,Africa
+Burkina Faso,BFA,2018,4.587,Africa
+Burkina Faso,BFA,2019,4.7687,Africa
+Burkina Faso,BFA,2020,4.834,Africa
+Burkina Faso,BFA,2021,4.67,Africa
+Burkina Faso,BFA,2022,4.638,Africa
+Burkina Faso,BFA,2023,4.548,Africa
+Burkina Faso,BFA,2024,4.383,Africa
+Burkina Faso,BFA,2025,4.455,Africa
+Burundi,BDI,2011,3.678,Africa
+Burundi,BDI,2012,3.706,Africa
+Burundi,BDI,2014,2.906,Africa
+Burundi,BDI,2015,2.905,Africa
+Burundi,BDI,2016,2.905,Africa
+Burundi,BDI,2017,2.905,Africa
+Burundi,BDI,2018,3.775,Africa
+Burundi,BDI,2019,3.7753,Africa
+Burundi,BDI,2020,3.775,Africa
+Cambodia,KHM,2011,4.101,Asia
+Cambodia,KHM,2012,4.067,Asia
+Cambodia,KHM,2014,3.819,Asia
+Cambodia,KHM,2015,3.907,Asia
+Cambodia,KHM,2016,4.168,Asia
+Cambodia,KHM,2017,4.433,Asia
+Cambodia,KHM,2018,4.7,Asia
+Cambodia,KHM,2019,4.8484,Asia
+Cambodia,KHM,2020,4.83,Asia
+Cambodia,KHM,2021,4.64,Asia
+Cambodia,KHM,2022,4.393,Asia
+Cambodia,KHM,2023,4.341,Asia
+Cambodia,KHM,2024,4.341,Asia
+Cambodia,KHM,2025,4.462,Asia
+Cameroon,CMR,2011,4.376,Africa
+Cameroon,CMR,2012,4.42,Africa
+Cameroon,CMR,2014,4.252,Africa
+Cameroon,CMR,2015,4.513,Africa
+Cameroon,CMR,2016,4.695,Africa
+Cameroon,CMR,2017,4.975,Africa
+Cameroon,CMR,2018,5.044,Africa
+Cameroon,CMR,2019,5.0849,Africa
+Cameroon,CMR,2020,5.142,Africa
+Cameroon,CMR,2021,5.048,Africa
+Cameroon,CMR,2022,4.973,Africa
+Cameroon,CMR,2023,4.874,Africa
+Cameroon,CMR,2024,4.887,Africa
+Cameroon,CMR,2025,5.083,Africa
+Canada,CAN,2011,7.499,North America
+Canada,CAN,2012,7.477,North America
+Canada,CAN,2014,7.427,North America
+Canada,CAN,2015,7.404,North America
+Canada,CAN,2016,7.316,North America
+Canada,CAN,2017,7.328,North America
+Canada,CAN,2018,7.278,North America
+Canada,CAN,2019,7.2321,North America
+Canada,CAN,2020,7.103,North America
+Canada,CAN,2021,7.025,North America
+Canada,CAN,2022,6.961,North America
+Canada,CAN,2023,6.9,North America
+Canada,CAN,2024,6.803,North America
+Canada,CAN,2025,6.741,North America
+Central African Republic,CAF,2011,3.568,Africa
+Central African Republic,CAF,2012,3.623,Africa
+Central African Republic,CAF,2014,3.678,Africa
+Central African Republic,CAF,2016,2.693,Africa
+Central African Republic,CAF,2017,3.083,Africa
+Central African Republic,CAF,2018,3.083,Africa
+Central African Republic,CAF,2019,3.4759,Africa
+Chad,TCD,2011,3.919,Africa
+Chad,TCD,2012,4.056,Africa
+Chad,TCD,2014,3.667,Africa
+Chad,TCD,2015,3.763,Africa
+Chad,TCD,2016,3.936,Africa
+Chad,TCD,2017,4.301,Africa
+Chad,TCD,2018,4.35,Africa
+Chad,TCD,2019,4.4227,Africa
+Chad,TCD,2020,4.355,Africa
+Chad,TCD,2021,4.251,Africa
+Chad,TCD,2022,4.397,Africa
+Chad,TCD,2023,4.471,Africa
+Chad,TCD,2024,4.384,Africa
+Chad,TCD,2025,4.385,Africa
+Chile,CHL,2011,6.128,South America
+Chile,CHL,2012,6.587,South America
+Chile,CHL,2014,6.67,South America
+Chile,CHL,2015,6.705,South America
+Chile,CHL,2016,6.652,South America
+Chile,CHL,2017,6.476,South America
+Chile,CHL,2018,6.444,South America
+Chile,CHL,2019,6.2285,South America
+Chile,CHL,2020,6.172,South America
+Chile,CHL,2021,6.172,South America
+Chile,CHL,2022,6.334,South America
+Chile,CHL,2023,6.36,South America
+Chile,CHL,2024,6.361,South America
+Chile,CHL,2025,6.302,South America
+China,CHN,2011,4.68,Asia
+China,CHN,2012,4.978,Asia
+China,CHN,2014,5.14,Asia
+China,CHN,2015,5.245,Asia
+China,CHN,2016,5.273,Asia
+China,CHN,2017,5.246,Asia
+China,CHN,2018,5.191,Asia
+China,CHN,2019,5.1239,Asia
+China,CHN,2020,5.339,Asia
+China,CHN,2021,5.585,Asia
+China,CHN,2022,5.818,Asia
+China,CHN,2023,5.973,Asia
+China,CHN,2024,5.921,Asia
+China,CHN,2025,6.074,Asia
+Colombia,COL,2011,6.202,South America
+Colombia,COL,2012,6.416,South America
+Colombia,COL,2014,6.477,South America
+Colombia,COL,2015,6.481,South America
+Colombia,COL,2016,6.357,South America
+Colombia,COL,2017,6.26,South America
+Colombia,COL,2018,6.125,South America
+Colombia,COL,2019,6.1634,South America
+Colombia,COL,2020,6.012,South America
+Colombia,COL,2021,5.781,South America
+Colombia,COL,2022,5.63,South America
+Colombia,COL,2023,5.695,South America
+Colombia,COL,2024,6.004,South America
+Colombia,COL,2025,6.04,South America
+Comoros,COM,2011,3.7,Africa
+Comoros,COM,2012,3.851,Africa
+Comoros,COM,2014,3.956,Africa
+Comoros,COM,2015,3.956,Africa
+Comoros,COM,2018,3.973,Africa
+Comoros,COM,2019,4.2886,Africa
+Comoros,COM,2020,4.289,Africa
+Comoros,COM,2021,4.609,Africa
+Comoros,COM,2022,3.545,Africa
+Comoros,COM,2023,3.566,Africa
+Comoros,COM,2024,3.754,Africa
+Comoros,COM,2025,3.925,Africa
+Congo,COG,2011,3.82,Africa
+Congo,COG,2012,4.297,Africa
+Congo,COG,2014,3.989,Africa
+Congo,COG,2015,4.236,Africa
+Congo,COG,2016,4.291,Africa
+Congo,COG,2017,4.559,Africa
+Congo,COG,2018,4.812,Africa
+Congo,COG,2019,5.1944,Africa
+Congo,COG,2020,5.342,Africa
+Congo,COG,2021,5.075,Africa
+Congo,COG,2022,5.267,Africa
+Congo,COG,2023,5.221,Africa
+Congo,COG,2024,5.03,Africa
+Congo,COG,2025,4.456,Africa
+Costa Rica,CRI,2011,7.251,North America
+Costa Rica,CRI,2012,7.257,North America
+Costa Rica,CRI,2014,7.226,North America
+Costa Rica,CRI,2015,7.087,North America
+Costa Rica,CRI,2016,7.079,North America
+Costa Rica,CRI,2017,7.072,North America
+Costa Rica,CRI,2018,7.167,North America
+Costa Rica,CRI,2019,7.1214,North America
+Costa Rica,CRI,2020,7.069,North America
+Costa Rica,CRI,2021,6.582,North America
+Costa Rica,CRI,2022,6.609,North America
+Costa Rica,CRI,2023,6.955,North America
+Costa Rica,CRI,2024,7.274,North America
+Costa Rica,CRI,2025,7.439,North America
+Cote d'Ivoire,CIV,2011,4.197,Africa
+Cote d'Ivoire,CIV,2014,3.655,Africa
+Cote d'Ivoire,CIV,2015,3.916,Africa
+Cote d'Ivoire,CIV,2016,4.18,Africa
+Cote d'Ivoire,CIV,2017,4.671,Africa
+Cote d'Ivoire,CIV,2018,4.944,Africa
+Cote d'Ivoire,CIV,2019,5.2333,Africa
+Cote d'Ivoire,CIV,2020,5.306,Africa
+Cote d'Ivoire,CIV,2021,5.235,Africa
+Cote d'Ivoire,CIV,2022,5.053,Africa
+Cote d'Ivoire,CIV,2023,5.08,Africa
+Cote d'Ivoire,CIV,2024,5.102,Africa
+Cote d'Ivoire,CIV,2025,5.148,Africa
+Croatia,HRV,2011,5.623,Europe
+Croatia,HRV,2012,5.661,Europe
+Croatia,HRV,2014,5.759,Europe
+Croatia,HRV,2015,5.488,Europe
+Croatia,HRV,2016,5.293,Europe
+Croatia,HRV,2017,5.321,Europe
+Croatia,HRV,2018,5.432,Europe
+Croatia,HRV,2019,5.5047,Europe
+Croatia,HRV,2020,5.882,Europe
+Croatia,HRV,2021,6.125,Europe
+Croatia,HRV,2022,6.125,Europe
+Croatia,HRV,2023,5.942,Europe
+Croatia,HRV,2024,5.87,Europe
+Croatia,HRV,2025,6.009,Europe
+Cuba,CUB,2011,5.418,
+Cyprus,CYP,2011,6.416,Europe
+Cyprus,CYP,2012,6.466,Europe
+Cyprus,CYP,2014,5.689,Europe
+Cyprus,CYP,2015,5.546,Europe
+Cyprus,CYP,2016,5.621,Europe
+Cyprus,CYP,2017,5.762,Europe
+Cyprus,CYP,2018,6.046,Europe
+Cyprus,CYP,2019,6.159,Europe
+Cyprus,CYP,2020,6.223,Europe
+Cyprus,CYP,2021,6.221,Europe
+Cyprus,CYP,2022,6.13,Europe
+Cyprus,CYP,2023,6.068,Europe
+Cyprus,CYP,2024,5.942,Europe
+Cyprus,CYP,2025,6.126,Europe
+Czechia,CZE,2011,6.36,Europe
+Czechia,CZE,2012,6.29,Europe
+Czechia,CZE,2014,6.505,Europe
+Czechia,CZE,2015,6.596,Europe
+Czechia,CZE,2016,6.609,Europe
+Czechia,CZE,2017,6.711,Europe
+Czechia,CZE,2018,6.852,Europe
+Czechia,CZE,2019,6.9109,Europe
+Czechia,CZE,2020,6.965,Europe
+Czechia,CZE,2021,6.92,Europe
+Czechia,CZE,2022,6.845,Europe
+Czechia,CZE,2023,6.822,Europe
+Czechia,CZE,2024,6.775,Europe
+Czechia,CZE,2025,6.821,Europe
+Democratic Republic of Congo,COD,2011,3.984,Africa
+Democratic Republic of Congo,COD,2012,4.578,Africa
+Democratic Republic of Congo,COD,2014,4.517,Africa
+Democratic Republic of Congo,COD,2015,4.272,Africa
+Democratic Republic of Congo,COD,2016,4.28,Africa
+Democratic Republic of Congo,COD,2017,4.245,Africa
+Democratic Republic of Congo,COD,2018,4.418,Africa
+Democratic Republic of Congo,COD,2019,4.311,Africa
+Democratic Republic of Congo,COD,2022,3.207,Africa
+Democratic Republic of Congo,COD,2023,3.295,Africa
+Democratic Republic of Congo,COD,2024,3.469,Africa
+Democratic Republic of Congo,COD,2025,3.761,Africa
+Denmark,DNK,2011,7.856,Europe
+Denmark,DNK,2012,7.693,Europe
+Denmark,DNK,2014,7.527,Europe
+Denmark,DNK,2015,7.526,Europe
+Denmark,DNK,2016,7.522,Europe
+Denmark,DNK,2017,7.555,Europe
+Denmark,DNK,2018,7.6,Europe
+Denmark,DNK,2019,7.6456,Europe
+Denmark,DNK,2020,7.62,Europe
+Denmark,DNK,2021,7.636,Europe
+Denmark,DNK,2022,7.586,Europe
+Denmark,DNK,2023,7.583,Europe
+Denmark,DNK,2024,7.521,Europe
+Denmark,DNK,2025,7.539,Europe
+Djibouti,DJI,2011,4.957,
+Djibouti,DJI,2012,4.69,
+Djibouti,DJI,2014,4.369,Africa
+Dominican Republic,DOM,2011,5.036,North America
+Dominican Republic,DOM,2012,4.963,North America
+Dominican Republic,DOM,2014,4.885,North America
+Dominican Republic,DOM,2015,5.155,North America
+Dominican Republic,DOM,2016,5.23,North America
+Dominican Republic,DOM,2017,5.302,North America
+Dominican Republic,DOM,2018,5.425,North America
+Dominican Republic,DOM,2019,5.6892,North America
+Dominican Republic,DOM,2020,5.545,North America
+Dominican Republic,DOM,2021,5.737,North America
+Dominican Republic,DOM,2022,5.569,North America
+Dominican Republic,DOM,2023,5.823,North America
+Dominican Republic,DOM,2024,5.846,North America
+Dominican Republic,DOM,2025,6.093,North America
+Ecuador,ECU,2011,5.425,South America
+Ecuador,ECU,2012,5.865,South America
+Ecuador,ECU,2014,5.975,South America
+Ecuador,ECU,2015,5.976,South America
+Ecuador,ECU,2016,6.008,South America
+Ecuador,ECU,2017,5.973,South America
+Ecuador,ECU,2018,6.028,South America
+Ecuador,ECU,2019,5.9252,South America
+Ecuador,ECU,2020,5.764,South America
+Ecuador,ECU,2021,5.533,South America
+Ecuador,ECU,2022,5.559,South America
+Ecuador,ECU,2023,5.725,South America
+Ecuador,ECU,2024,5.965,South America
+Ecuador,ECU,2025,6.144,South America
+Egypt,EGY,2011,4.853,Africa
+Egypt,EGY,2012,4.273,Africa
+Egypt,EGY,2014,4.194,Africa
+Egypt,EGY,2015,4.362,Africa
+Egypt,EGY,2016,4.735,Africa
+Egypt,EGY,2017,4.419,Africa
+Egypt,EGY,2018,4.166,Africa
+Egypt,EGY,2019,4.1514,Africa
+Egypt,EGY,2020,4.283,Africa
+Egypt,EGY,2021,4.288,Africa
+Egypt,EGY,2022,4.17,Africa
+Egypt,EGY,2023,3.977,Africa
+Egypt,EGY,2024,3.817,Africa
+Egypt,EGY,2025,3.862,Africa
+El Salvador,SLV,2011,5.956,North America
+El Salvador,SLV,2012,5.809,North America
+El Salvador,SLV,2014,6.13,North America
+El Salvador,SLV,2015,6.068,North America
+El Salvador,SLV,2016,6.003,North America
+El Salvador,SLV,2017,6.167,North America
+El Salvador,SLV,2018,6.253,North America
+El Salvador,SLV,2019,6.3483,North America
+El Salvador,SLV,2020,6.061,North America
+El Salvador,SLV,2021,6.12,North America
+El Salvador,SLV,2022,6.122,North America
+El Salvador,SLV,2023,6.469,North America
+El Salvador,SLV,2024,6.492,North America
+El Salvador,SLV,2025,6.578,North America
+Estonia,EST,2011,5.33,Europe
+Estonia,EST,2012,5.426,Europe
+Estonia,EST,2014,5.429,Europe
+Estonia,EST,2015,5.517,Europe
+Estonia,EST,2016,5.611,Europe
+Estonia,EST,2017,5.739,Europe
+Estonia,EST,2018,5.893,Europe
+Estonia,EST,2019,6.0218,Europe
+Estonia,EST,2020,6.189,Europe
+Estonia,EST,2021,6.341,Europe
+Estonia,EST,2022,6.455,Europe
+Estonia,EST,2023,6.448,Europe
+Estonia,EST,2024,6.417,Europe
+Estonia,EST,2025,6.41,Europe
+Eswatini,SWZ,2012,4.867,Africa
+Eswatini,SWZ,2014,4.867,Africa
+Eswatini,SWZ,2018,4.212,Africa
+Eswatini,SWZ,2019,4.3081,Africa
+Eswatini,SWZ,2020,4.308,Africa
+Eswatini,SWZ,2021,4.396,Africa
+Eswatini,SWZ,2023,3.502,Africa
+Eswatini,SWZ,2024,3.774,Africa
+Eswatini,SWZ,2025,3.909,Africa
+Ethiopia,ETH,2011,4.064,Africa
+Ethiopia,ETH,2012,4.561,Africa
+Ethiopia,ETH,2014,4.512,Africa
+Ethiopia,ETH,2015,4.508,Africa
+Ethiopia,ETH,2016,4.46,Africa
+Ethiopia,ETH,2017,4.35,Africa
+Ethiopia,ETH,2018,4.286,Africa
+Ethiopia,ETH,2019,4.1862,Africa
+Ethiopia,ETH,2020,4.275,Africa
+Ethiopia,ETH,2021,4.241,Africa
+Ethiopia,ETH,2022,4.091,Africa
+Ethiopia,ETH,2023,3.861,Africa
+Ethiopia,ETH,2024,3.898,Africa
+Ethiopia,ETH,2025,3.985,Africa
+Finland,FIN,2011,7.579,Europe
+Finland,FIN,2012,7.389,Europe
+Finland,FIN,2014,7.406,Europe
+Finland,FIN,2015,7.413,Europe
+Finland,FIN,2016,7.469,Europe
+Finland,FIN,2017,7.632,Europe
+Finland,FIN,2018,7.769,Europe
+Finland,FIN,2019,7.8087,Europe
+Finland,FIN,2020,7.842,Europe
+Finland,FIN,2021,7.821,Europe
+Finland,FIN,2022,7.804,Europe
+Finland,FIN,2023,7.741,Europe
+Finland,FIN,2024,7.736,Europe
+Finland,FIN,2025,7.764,Europe
+France,FRA,2011,6.746,Europe
+France,FRA,2012,6.764,Europe
+France,FRA,2014,6.575,Europe
+France,FRA,2015,6.478,Europe
+France,FRA,2016,6.442,Europe
+France,FRA,2017,6.489,Europe
+France,FRA,2018,6.592,Europe
+France,FRA,2019,6.6638,Europe
+France,FRA,2020,6.69,Europe
+France,FRA,2021,6.687,Europe
+France,FRA,2022,6.661,Europe
+France,FRA,2023,6.609,Europe
+France,FRA,2024,6.593,Europe
+France,FRA,2025,6.586,Europe
+Gabon,GAB,2012,4.114,Africa
+Gabon,GAB,2014,3.896,Africa
+Gabon,GAB,2015,4.121,Africa
+Gabon,GAB,2016,4.465,Africa
+Gabon,GAB,2017,4.758,Africa
+Gabon,GAB,2018,4.799,Africa
+Gabon,GAB,2019,4.8293,Africa
+Gabon,GAB,2020,4.852,Africa
+Gabon,GAB,2021,4.958,Africa
+Gabon,GAB,2022,5.035,Africa
+Gabon,GAB,2023,5.106,Africa
+Gabon,GAB,2024,5.12,Africa
+Gabon,GAB,2025,5.167,Africa
+Gambia,GMB,2018,4.516,Africa
+Gambia,GMB,2019,4.7506,Africa
+Gambia,GMB,2020,5.051,Africa
+Gambia,GMB,2021,5.164,Africa
+Gambia,GMB,2022,4.279,Africa
+Gambia,GMB,2023,4.485,Africa
+Gambia,GMB,2024,4.423,Africa
+Gambia,GMB,2025,4.306,Africa
+Georgia,GEO,2011,3.892,Asia
+Georgia,GEO,2012,4.187,Asia
+Georgia,GEO,2014,4.297,Asia
+Georgia,GEO,2015,4.252,Asia
+Georgia,GEO,2016,4.286,Asia
+Georgia,GEO,2017,4.34,Asia
+Georgia,GEO,2018,4.519,Asia
+Georgia,GEO,2019,4.6726,Asia
+Georgia,GEO,2020,4.891,Asia
+Georgia,GEO,2021,4.973,Asia
+Georgia,GEO,2022,5.109,Asia
+Georgia,GEO,2023,5.185,Asia
+Georgia,GEO,2024,5.4,Asia
+Georgia,GEO,2025,5.517,Asia
+Germany,DEU,2011,6.572,Europe
+Germany,DEU,2012,6.672,Europe
+Germany,DEU,2014,6.75,Europe
+Germany,DEU,2015,6.994,Europe
+Germany,DEU,2016,6.951,Europe
+Germany,DEU,2017,6.965,Europe
+Germany,DEU,2018,6.985,Europe
+Germany,DEU,2019,7.0758,Europe
+Germany,DEU,2020,7.155,Europe
+Germany,DEU,2021,7.034,Europe
+Germany,DEU,2022,6.892,Europe
+Germany,DEU,2023,6.719,Europe
+Germany,DEU,2024,6.753,Europe
+Germany,DEU,2025,6.882,Europe
+Ghana,GHA,2011,4.705,Africa
+Ghana,GHA,2012,5.091,Africa
+Ghana,GHA,2014,4.633,Africa
+Ghana,GHA,2015,4.276,Africa
+Ghana,GHA,2016,4.12,Africa
+Ghana,GHA,2017,4.657,Africa
+Ghana,GHA,2018,4.996,Africa
+Ghana,GHA,2019,5.148,Africa
+Ghana,GHA,2020,5.088,Africa
+Ghana,GHA,2021,4.872,Africa
+Ghana,GHA,2022,4.605,Africa
+Ghana,GHA,2023,4.289,Africa
+Ghana,GHA,2024,4.34,Africa
+Ghana,GHA,2025,4.554,Africa
+Greece,GRC,2011,6.133,Europe
+Greece,GRC,2012,5.435,Europe
+Greece,GRC,2014,4.857,Europe
+Greece,GRC,2015,5.033,Europe
+Greece,GRC,2016,5.227,Europe
+Greece,GRC,2017,5.358,Europe
+Greece,GRC,2018,5.287,Europe
+Greece,GRC,2019,5.515,Europe
+Greece,GRC,2020,5.723,Europe
+Greece,GRC,2021,5.948,Europe
+Greece,GRC,2022,5.931,Europe
+Greece,GRC,2023,5.934,Europe
+Greece,GRC,2024,5.776,Europe
+Greece,GRC,2025,5.697,Europe
+Guatemala,GTM,2011,6.277,North America
+Guatemala,GTM,2012,5.965,North America
+Guatemala,GTM,2014,6.123,North America
+Guatemala,GTM,2015,6.324,North America
+Guatemala,GTM,2016,6.454,North America
+Guatemala,GTM,2017,6.382,North America
+Guatemala,GTM,2018,6.436,North America
+Guatemala,GTM,2019,6.3989,North America
+Guatemala,GTM,2020,6.435,North America
+Guatemala,GTM,2021,6.262,North America
+Guatemala,GTM,2022,6.15,North America
+Guatemala,GTM,2023,6.287,North America
+Guatemala,GTM,2024,6.362,North America
+Guatemala,GTM,2025,6.533,North America
+Guinea,GIN,2011,4.171,Africa
+Guinea,GIN,2012,3.847,Africa
+Guinea,GIN,2014,3.656,Africa
+Guinea,GIN,2015,3.607,Africa
+Guinea,GIN,2016,3.507,Africa
+Guinea,GIN,2017,3.964,Africa
+Guinea,GIN,2018,4.534,Africa
+Guinea,GIN,2019,4.9493,Africa
+Guinea,GIN,2020,4.984,Africa
+Guinea,GIN,2021,4.891,Africa
+Guinea,GIN,2022,5.072,Africa
+Guinea,GIN,2023,5.023,Africa
+Guinea,GIN,2024,4.929,Africa
+Guinea,GIN,2025,4.609,Africa
+Guyana,GUY,2011,5.993,South America
+Haiti,HTI,2011,3.789,North America
+Haiti,HTI,2012,4.341,North America
+Haiti,HTI,2014,4.518,North America
+Haiti,HTI,2015,4.028,North America
+Haiti,HTI,2016,3.603,North America
+Haiti,HTI,2017,3.582,North America
+Haiti,HTI,2018,3.597,North America
+Haiti,HTI,2019,3.7208,North America
+Haiti,HTI,2020,3.615,North America
+Honduras,HND,2011,5.564,North America
+Honduras,HND,2012,5.142,North America
+Honduras,HND,2014,4.788,North America
+Honduras,HND,2015,4.871,North America
+Honduras,HND,2016,5.181,North America
+Honduras,HND,2017,5.504,North America
+Honduras,HND,2018,5.86,North America
+Honduras,HND,2019,5.9532,North America
+Honduras,HND,2020,5.919,North America
+Honduras,HND,2021,6.022,North America
+Honduras,HND,2022,6.023,North America
+Honduras,HND,2023,5.968,North America
+Honduras,HND,2024,5.964,North America
+Honduras,HND,2025,6.096,North America
+Hong Kong,HKG,2011,5.424,Asia
+Hong Kong,HKG,2012,5.523,Asia
+Hong Kong,HKG,2014,5.474,Asia
+Hong Kong,HKG,2015,5.458,Asia
+Hong Kong,HKG,2016,5.472,Asia
+Hong Kong,HKG,2017,5.43,Asia
+Hong Kong,HKG,2018,5.43,Asia
+Hong Kong,HKG,2019,5.5104,Asia
+Hong Kong,HKG,2020,5.477,Asia
+Hong Kong,HKG,2021,5.425,Asia
+Hong Kong,HKG,2022,5.308,Asia
+Hong Kong,HKG,2023,5.316,Asia
+Hong Kong,HKG,2024,5.491,Asia
+Hong Kong,HKG,2025,5.569,Asia
+Hungary,HUN,2011,4.943,Europe
+Hungary,HUN,2012,4.775,Europe
+Hungary,HUN,2014,4.8,Europe
+Hungary,HUN,2015,5.145,Europe
+Hungary,HUN,2016,5.324,Europe
+Hungary,HUN,2017,5.62,Europe
+Hungary,HUN,2018,5.758,Europe
+Hungary,HUN,2019,6.0004,Europe
+Hungary,HUN,2020,5.992,Europe
+Hungary,HUN,2021,6.086,Europe
+Hungary,HUN,2022,6.041,Europe
+Hungary,HUN,2023,6.017,Europe
+Hungary,HUN,2024,5.915,Europe
+Hungary,HUN,2025,5.937,Europe
+Iceland,ISL,2011,6.888,Europe
+Iceland,ISL,2012,7.355,Europe
+Iceland,ISL,2014,7.561,Europe
+Iceland,ISL,2015,7.501,Europe
+Iceland,ISL,2016,7.504,Europe
+Iceland,ISL,2017,7.495,Europe
+Iceland,ISL,2018,7.494,Europe
+Iceland,ISL,2019,7.5045,Europe
+Iceland,ISL,2020,7.554,Europe
+Iceland,ISL,2021,7.557,Europe
+Iceland,ISL,2022,7.53,Europe
+Iceland,ISL,2023,7.525,Europe
+Iceland,ISL,2024,7.515,Europe
+Iceland,ISL,2025,7.54,Europe
+India,IND,2011,4.975,Asia
+India,IND,2012,4.772,Asia
+India,IND,2014,4.565,Asia
+India,IND,2015,4.404,Asia
+India,IND,2016,4.315,Asia
+India,IND,2017,4.19,Asia
+India,IND,2018,4.015,Asia
+India,IND,2019,3.5733,Asia
+India,IND,2020,3.819,Asia
+India,IND,2021,3.777,Asia
+India,IND,2022,4.036,Asia
+India,IND,2023,4.054,Asia
+India,IND,2024,4.389,Asia
+India,IND,2025,4.536,Asia
+Indonesia,IDN,2011,5.159,Asia
+Indonesia,IDN,2012,5.348,Asia
+Indonesia,IDN,2014,5.399,Asia
+Indonesia,IDN,2015,5.314,Asia
+Indonesia,IDN,2016,5.262,Asia
+Indonesia,IDN,2017,5.093,Asia
+Indonesia,IDN,2018,5.192,Asia
+Indonesia,IDN,2019,5.2856,Asia
+Indonesia,IDN,2020,5.345,Asia
+Indonesia,IDN,2021,5.24,Asia
+Indonesia,IDN,2022,5.277,Asia
+Indonesia,IDN,2023,5.568,Asia
+Indonesia,IDN,2024,5.617,Asia
+Indonesia,IDN,2025,5.617,Asia
+Iran,IRN,2011,5.149,Asia
+Iran,IRN,2012,4.643,Asia
+Iran,IRN,2014,4.686,Asia
+Iran,IRN,2015,4.813,Asia
+Iran,IRN,2016,4.692,Asia
+Iran,IRN,2017,4.707,Asia
+Iran,IRN,2018,4.548,Asia
+Iran,IRN,2019,4.6724,Asia
+Iran,IRN,2020,4.721,Asia
+Iran,IRN,2021,4.888,Asia
+Iran,IRN,2022,4.876,Asia
+Iran,IRN,2023,4.923,Asia
+Iran,IRN,2024,5.093,Asia
+Iran,IRN,2025,5.151,Asia
+Iraq,IRQ,2011,4.882,Asia
+Iraq,IRQ,2012,4.817,Asia
+Iraq,IRQ,2014,4.677,Asia
+Iraq,IRQ,2015,4.575,Asia
+Iraq,IRQ,2016,4.497,Asia
+Iraq,IRQ,2017,4.456,Asia
+Iraq,IRQ,2018,4.437,Asia
+Iraq,IRQ,2019,4.7848,Asia
+Iraq,IRQ,2020,4.854,Asia
+Iraq,IRQ,2021,4.941,Asia
+Iraq,IRQ,2022,4.941,Asia
+Iraq,IRQ,2023,5.166,Asia
+Iraq,IRQ,2024,4.976,Asia
+Iraq,IRQ,2025,5.212,Asia
+Ireland,IRL,2011,7.284,Europe
+Ireland,IRL,2012,7.076,Europe
+Ireland,IRL,2014,6.94,Europe
+Ireland,IRL,2015,6.907,Europe
+Ireland,IRL,2016,6.977,Europe
+Ireland,IRL,2017,6.977,Europe
+Ireland,IRL,2018,7.021,Europe
+Ireland,IRL,2019,7.0937,Europe
+Ireland,IRL,2020,7.085,Europe
+Ireland,IRL,2021,7.041,Europe
+Ireland,IRL,2022,6.911,Europe
+Ireland,IRL,2023,6.838,Europe
+Ireland,IRL,2024,6.889,Europe
+Ireland,IRL,2025,6.928,Europe
+Israel,ISR,2011,7.199,Asia
+Israel,ISR,2012,7.301,Asia
+Israel,ISR,2014,7.278,Asia
+Israel,ISR,2015,7.267,Asia
+Israel,ISR,2016,7.213,Asia
+Israel,ISR,2017,7.19,Asia
+Israel,ISR,2018,7.139,Asia
+Israel,ISR,2019,7.1286,Asia
+Israel,ISR,2020,7.157,Asia
+Israel,ISR,2021,7.364,Asia
+Israel,ISR,2022,7.473,Asia
+Israel,ISR,2023,7.341,Asia
+Israel,ISR,2024,7.234,Asia
+Israel,ISR,2025,7.187,Asia
+Italy,ITA,2011,6.578,Europe
+Italy,ITA,2012,6.021,Europe
+Italy,ITA,2014,5.948,Europe
+Italy,ITA,2015,5.977,Europe
+Italy,ITA,2016,5.964,Europe
+Italy,ITA,2017,6.0,Europe
+Italy,ITA,2018,6.223,Europe
+Italy,ITA,2019,6.3874,Europe
+Italy,ITA,2020,6.483,Europe
+Italy,ITA,2021,6.467,Europe
+Italy,ITA,2022,6.405,Europe
+Italy,ITA,2023,6.324,Europe
+Italy,ITA,2024,6.415,Europe
+Italy,ITA,2025,6.574,Europe
+Jamaica,JAM,2011,6.208,North America
+Jamaica,JAM,2012,5.374,North America
+Jamaica,JAM,2014,5.709,North America
+Jamaica,JAM,2015,5.51,North America
+Jamaica,JAM,2016,5.311,North America
+Jamaica,JAM,2017,5.89,North America
+Jamaica,JAM,2018,5.89,North America
+Jamaica,JAM,2019,5.8898,North America
+Jamaica,JAM,2020,6.309,North America
+Jamaica,JAM,2021,5.85,North America
+Jamaica,JAM,2022,5.703,North America
+Jamaica,JAM,2023,5.842,North America
+Jamaica,JAM,2024,5.87,North America
+Jamaica,JAM,2025,6.305,North America
+Japan,JPN,2011,6.059,Asia
+Japan,JPN,2012,6.064,Asia
+Japan,JPN,2014,5.987,Asia
+Japan,JPN,2015,5.921,Asia
+Japan,JPN,2016,5.92,Asia
+Japan,JPN,2017,5.915,Asia
+Japan,JPN,2018,5.886,Asia
+Japan,JPN,2019,5.8708,Asia
+Japan,JPN,2020,5.94,Asia
+Japan,JPN,2021,6.039,Asia
+Japan,JPN,2022,6.129,Asia
+Japan,JPN,2023,6.06,Asia
+Japan,JPN,2024,6.147,Asia
+Japan,JPN,2025,6.13,Asia
+Jordan,JOR,2011,5.706,Asia
+Jordan,JOR,2012,5.414,Asia
+Jordan,JOR,2014,5.192,Asia
+Jordan,JOR,2015,5.303,Asia
+Jordan,JOR,2016,5.336,Asia
+Jordan,JOR,2017,5.161,Asia
+Jordan,JOR,2018,4.906,Asia
+Jordan,JOR,2019,4.6334,Asia
+Jordan,JOR,2020,4.395,Asia
+Jordan,JOR,2021,4.152,Asia
+Jordan,JOR,2022,4.12,Asia
+Jordan,JOR,2023,4.186,Asia
+Jordan,JOR,2024,4.31,Asia
+Jordan,JOR,2025,4.478,Asia
+Kazakhstan,KAZ,2011,5.594,Asia
+Kazakhstan,KAZ,2012,5.671,Asia
+Kazakhstan,KAZ,2014,5.855,Asia
+Kazakhstan,KAZ,2015,5.919,Asia
+Kazakhstan,KAZ,2016,5.819,Asia
+Kazakhstan,KAZ,2017,5.79,Asia
+Kazakhstan,KAZ,2018,5.809,Asia
+Kazakhstan,KAZ,2019,6.0579,Asia
+Kazakhstan,KAZ,2020,6.152,Asia
+Kazakhstan,KAZ,2021,6.234,Asia
+Kazakhstan,KAZ,2022,6.144,Asia
+Kazakhstan,KAZ,2023,6.188,Asia
+Kazakhstan,KAZ,2024,6.378,Asia
+Kazakhstan,KAZ,2025,6.633,Asia
+Kenya,KEN,2011,4.18,Africa
+Kenya,KEN,2012,4.403,Africa
+Kenya,KEN,2014,4.419,Africa
+Kenya,KEN,2015,4.356,Africa
+Kenya,KEN,2016,4.553,Africa
+Kenya,KEN,2017,4.41,Africa
+Kenya,KEN,2018,4.509,Africa
+Kenya,KEN,2019,4.583,Africa
+Kenya,KEN,2020,4.607,Africa
+Kenya,KEN,2021,4.543,Africa
+Kenya,KEN,2022,4.487,Africa
+Kenya,KEN,2023,4.47,Africa
+Kenya,KEN,2024,4.51,Africa
+Kenya,KEN,2025,4.674,Africa
+Kosovo,OWID_KOS,2011,5.42,Europe
+Kosovo,OWID_KOS,2012,5.222,Europe
+Kosovo,OWID_KOS,2014,5.589,Europe
+Kosovo,OWID_KOS,2015,5.401,Europe
+Kosovo,OWID_KOS,2016,5.279,Europe
+Kosovo,OWID_KOS,2017,5.662,Europe
+Kosovo,OWID_KOS,2018,6.1,Europe
+Kosovo,OWID_KOS,2019,6.3252,Europe
+Kosovo,OWID_KOS,2020,6.372,Europe
+Kosovo,OWID_KOS,2021,6.455,Europe
+Kosovo,OWID_KOS,2022,6.368,Europe
+Kosovo,OWID_KOS,2023,6.561,Europe
+Kosovo,OWID_KOS,2024,6.659,Europe
+Kosovo,OWID_KOS,2025,6.91,Europe
+Kuwait,KWT,2011,6.574,Asia
+Kuwait,KWT,2012,6.515,Asia
+Kuwait,KWT,2014,6.295,Asia
+Kuwait,KWT,2015,6.239,Asia
+Kuwait,KWT,2016,6.105,Asia
+Kuwait,KWT,2017,6.083,Asia
+Kuwait,KWT,2018,6.021,Asia
+Kuwait,KWT,2019,6.1021,Asia
+Kuwait,KWT,2020,6.106,Asia
+Kuwait,KWT,2021,6.106,Asia
+Kuwait,KWT,2023,6.951,Asia
+Kuwait,KWT,2024,6.629,Asia
+Kuwait,KWT,2025,6.543,Asia
+Kyrgyzstan,KGZ,2011,4.828,Asia
+Kyrgyzstan,KGZ,2012,5.042,Asia
+Kyrgyzstan,KGZ,2014,5.286,Asia
+Kyrgyzstan,KGZ,2015,5.185,Asia
+Kyrgyzstan,KGZ,2016,5.004,Asia
+Kyrgyzstan,KGZ,2017,5.131,Asia
+Kyrgyzstan,KGZ,2018,5.261,Asia
+Kyrgyzstan,KGZ,2019,5.5415,Asia
+Kyrgyzstan,KGZ,2020,5.744,Asia
+Kyrgyzstan,KGZ,2021,5.828,Asia
+Kyrgyzstan,KGZ,2022,5.825,Asia
+Kyrgyzstan,KGZ,2023,5.714,Asia
+Kyrgyzstan,KGZ,2024,5.858,Asia
+Kyrgyzstan,KGZ,2025,6.049,Asia
+Laos,LAO,2011,5.161,Asia
+Laos,LAO,2012,4.787,Asia
+Laos,LAO,2014,4.876,Asia
+Laos,LAO,2015,4.876,Asia
+Laos,LAO,2017,4.623,Asia
+Laos,LAO,2018,4.796,Asia
+Laos,LAO,2019,4.8886,Asia
+Laos,LAO,2020,5.03,Asia
+Laos,LAO,2021,5.14,Asia
+Laos,LAO,2022,5.111,Asia
+Laos,LAO,2023,5.139,Asia
+Laos,LAO,2024,5.301,Asia
+Laos,LAO,2025,5.515,Asia
+Latvia,LVA,2011,4.762,Europe
+Latvia,LVA,2012,5.046,Europe
+Latvia,LVA,2014,5.098,Europe
+Latvia,LVA,2015,5.56,Europe
+Latvia,LVA,2016,5.85,Europe
+Latvia,LVA,2017,5.933,Europe
+Latvia,LVA,2018,5.94,Europe
+Latvia,LVA,2019,5.95,Europe
+Latvia,LVA,2020,6.032,Europe
+Latvia,LVA,2021,6.18,Europe
+Latvia,LVA,2022,6.213,Europe
+Latvia,LVA,2023,6.234,Europe
+Latvia,LVA,2024,6.207,Europe
+Latvia,LVA,2025,6.365,Europe
+Lebanon,LBN,2011,5.049,Asia
+Lebanon,LBN,2012,4.931,Asia
+Lebanon,LBN,2014,4.839,Asia
+Lebanon,LBN,2015,5.129,Asia
+Lebanon,LBN,2016,5.225,Asia
+Lebanon,LBN,2017,5.199,Asia
+Lebanon,LBN,2018,5.197,Asia
+Lebanon,LBN,2019,4.7715,Asia
+Lebanon,LBN,2020,4.584,Asia
+Lebanon,LBN,2021,2.955,Asia
+Lebanon,LBN,2022,2.392,Asia
+Lebanon,LBN,2023,2.707,Asia
+Lebanon,LBN,2024,3.188,Asia
+Lebanon,LBN,2025,3.723,
+Lesotho,LSO,2012,4.898,Africa
+Lesotho,LSO,2014,4.898,Africa
+Lesotho,LSO,2016,3.808,Africa
+Lesotho,LSO,2017,3.808,Africa
+Lesotho,LSO,2018,3.802,Africa
+Lesotho,LSO,2019,3.6528,Africa
+Lesotho,LSO,2020,3.512,Africa
+Lesotho,LSO,2021,3.512,Africa
+Lesotho,LSO,2023,3.186,Africa
+Lesotho,LSO,2024,3.757,Africa
+Lesotho,LSO,2025,4.375,Africa
+Liberia,LBR,2011,4.04,Africa
+Liberia,LBR,2012,4.196,Africa
+Liberia,LBR,2014,4.571,Africa
+Liberia,LBR,2015,3.622,Africa
+Liberia,LBR,2016,3.533,Africa
+Liberia,LBR,2017,3.495,Africa
+Liberia,LBR,2018,3.975,Africa
+Liberia,LBR,2019,4.5579,Africa
+Liberia,LBR,2020,4.625,Africa
+Liberia,LBR,2021,5.122,Africa
+Liberia,LBR,2022,4.042,Africa
+Liberia,LBR,2023,4.269,Africa
+Liberia,LBR,2024,4.277,Africa
+Liberia,LBR,2025,4.28,Africa
+Libya,LBY,2011,5.178,Africa
+Libya,LBY,2012,5.34,Africa
+Libya,LBY,2014,5.754,Africa
+Libya,LBY,2015,5.615,Africa
+Libya,LBY,2016,5.525,Africa
+Libya,LBY,2017,5.566,Africa
+Libya,LBY,2018,5.525,Africa
+Libya,LBY,2019,5.4888,Africa
+Libya,LBY,2020,5.41,Africa
+Libya,LBY,2021,5.33,Africa
+Libya,LBY,2023,5.866,Africa
+Libya,LBY,2024,5.82,Africa
+Libya,LBY,2025,5.731,Africa
+Lithuania,LTU,2011,5.588,Europe
+Lithuania,LTU,2012,5.426,Europe
+Lithuania,LTU,2014,5.833,Europe
+Lithuania,LTU,2015,5.813,Europe
+Lithuania,LTU,2016,5.902,Europe
+Lithuania,LTU,2017,5.952,Europe
+Lithuania,LTU,2018,6.149,Europe
+Lithuania,LTU,2019,6.2155,Europe
+Lithuania,LTU,2020,6.255,Europe
+Lithuania,LTU,2021,6.446,Europe
+Lithuania,LTU,2022,6.763,Europe
+Lithuania,LTU,2023,6.818,Europe
+Lithuania,LTU,2024,6.829,Europe
+Lithuania,LTU,2025,6.704,Europe
+Luxembourg,LUX,2011,7.051,Europe
+Luxembourg,LUX,2012,7.054,Europe
+Luxembourg,LUX,2014,6.946,Europe
+Luxembourg,LUX,2015,6.871,Europe
+Luxembourg,LUX,2016,6.863,Europe
+Luxembourg,LUX,2017,6.91,Europe
+Luxembourg,LUX,2018,7.09,Europe
+Luxembourg,LUX,2019,7.2375,Europe
+Luxembourg,LUX,2020,7.324,Europe
+Luxembourg,LUX,2021,7.404,Europe
+Luxembourg,LUX,2022,7.228,Europe
+Luxembourg,LUX,2023,7.122,Europe
+Luxembourg,LUX,2024,7.122,Europe
+Luxembourg,LUX,2025,7.063,Europe
+Madagascar,MDG,2011,4.309,Africa
+Madagascar,MDG,2012,3.966,Africa
+Madagascar,MDG,2014,3.681,Africa
+Madagascar,MDG,2015,3.695,Africa
+Madagascar,MDG,2016,3.644,Africa
+Madagascar,MDG,2017,3.774,Africa
+Madagascar,MDG,2018,3.933,Africa
+Madagascar,MDG,2019,4.1656,Africa
+Madagascar,MDG,2020,4.208,Africa
+Madagascar,MDG,2021,4.339,Africa
+Madagascar,MDG,2022,4.019,Africa
+Madagascar,MDG,2023,4.228,Africa
+Madagascar,MDG,2024,4.157,Africa
+Madagascar,MDG,2025,4.174,Africa
+Malawi,MWI,2011,4.624,Africa
+Malawi,MWI,2012,4.113,Africa
+Malawi,MWI,2014,4.292,Africa
+Malawi,MWI,2015,4.156,Africa
+Malawi,MWI,2016,3.97,Africa
+Malawi,MWI,2017,3.587,Africa
+Malawi,MWI,2018,3.41,Africa
+Malawi,MWI,2019,3.538,Africa
+Malawi,MWI,2020,3.6,Africa
+Malawi,MWI,2021,3.75,Africa
+Malawi,MWI,2022,3.495,Africa
+Malawi,MWI,2023,3.421,Africa
+Malawi,MWI,2024,3.26,Africa
+Malawi,MWI,2025,3.284,Africa
+Malaysia,MYS,2011,5.823,Asia
+Malaysia,MYS,2012,5.76,Asia
+Malaysia,MYS,2014,5.77,Asia
+Malaysia,MYS,2015,6.005,Asia
+Malaysia,MYS,2016,6.084,Asia
+Malaysia,MYS,2017,6.322,Asia
+Malaysia,MYS,2018,5.339,Asia
+Malaysia,MYS,2019,5.3843,Asia
+Malaysia,MYS,2020,5.384,Asia
+Malaysia,MYS,2021,5.711,Asia
+Malaysia,MYS,2022,6.012,Asia
+Malaysia,MYS,2023,5.975,Asia
+Malaysia,MYS,2024,5.955,Asia
+Malaysia,MYS,2025,6.005,Asia
+Maldives,MDV,2019,5.1976,Asia
+Maldives,MDV,2020,5.198,Asia
+Mali,MLI,2011,3.967,Africa
+Mali,MLI,2012,4.247,Africa
+Mali,MLI,2014,3.995,Africa
+Mali,MLI,2015,4.073,Africa
+Mali,MLI,2016,4.19,Africa
+Mali,MLI,2017,4.447,Africa
+Mali,MLI,2018,4.39,Africa
+Mali,MLI,2019,4.7293,Africa
+Mali,MLI,2020,4.723,Africa
+Mali,MLI,2021,4.479,Africa
+Mali,MLI,2022,4.198,Africa
+Mali,MLI,2023,4.232,Africa
+Mali,MLI,2024,4.345,Africa
+Mali,MLI,2025,4.588,Africa
+Malta,MLT,2011,5.96,Europe
+Malta,MLT,2012,5.964,Europe
+Malta,MLT,2014,6.302,Europe
+Malta,MLT,2015,6.488,Europe
+Malta,MLT,2016,6.527,Europe
+Malta,MLT,2017,6.627,Europe
+Malta,MLT,2018,6.726,Europe
+Malta,MLT,2019,6.7728,Europe
+Malta,MLT,2020,6.602,Europe
+Malta,MLT,2021,6.447,Europe
+Malta,MLT,2022,6.3,Europe
+Malta,MLT,2023,6.346,Europe
+Malta,MLT,2024,6.316,Europe
+Malta,MLT,2025,6.436,Europe
+Mauritania,MRT,2011,4.643,Africa
+Mauritania,MRT,2012,4.758,Africa
+Mauritania,MRT,2014,4.436,Africa
+Mauritania,MRT,2015,4.201,Africa
+Mauritania,MRT,2016,4.292,Africa
+Mauritania,MRT,2017,4.356,Africa
+Mauritania,MRT,2018,4.49,Africa
+Mauritania,MRT,2019,4.3746,Africa
+Mauritania,MRT,2020,4.227,Africa
+Mauritania,MRT,2021,4.153,Africa
+Mauritania,MRT,2022,4.724,Africa
+Mauritania,MRT,2023,4.505,Africa
+Mauritania,MRT,2024,4.542,Africa
+Mauritania,MRT,2025,4.473,Africa
+Mauritius,MUS,2011,5.477,Africa
+Mauritius,MUS,2012,5.477,Africa
+Mauritius,MUS,2014,5.477,Africa
+Mauritius,MUS,2015,5.648,Africa
+Mauritius,MUS,2016,5.629,Africa
+Mauritius,MUS,2017,5.891,Africa
+Mauritius,MUS,2018,5.888,Africa
+Mauritius,MUS,2019,6.1013,Africa
+Mauritius,MUS,2020,6.049,Africa
+Mauritius,MUS,2021,6.071,Africa
+Mauritius,MUS,2022,5.902,Africa
+Mauritius,MUS,2023,5.816,Africa
+Mauritius,MUS,2024,5.832,Africa
+Mauritius,MUS,2025,5.939,Africa
+Mexico,MEX,2011,6.74,North America
+Mexico,MEX,2012,7.088,North America
+Mexico,MEX,2014,7.187,North America
+Mexico,MEX,2015,6.778,North America
+Mexico,MEX,2016,6.578,North America
+Mexico,MEX,2017,6.488,North America
+Mexico,MEX,2018,6.595,North America
+Mexico,MEX,2019,6.465,North America
+Mexico,MEX,2020,6.317,North America
+Mexico,MEX,2021,6.128,North America
+Mexico,MEX,2022,6.33,North America
+Mexico,MEX,2023,6.678,North America
+Mexico,MEX,2024,6.979,North America
+Mexico,MEX,2025,6.972,North America
+Moldova,MDA,2011,5.305,Europe
+Moldova,MDA,2012,5.791,Europe
+Moldova,MDA,2014,5.889,Europe
+Moldova,MDA,2015,5.897,Europe
+Moldova,MDA,2016,5.838,Europe
+Moldova,MDA,2017,5.64,Europe
+Moldova,MDA,2018,5.529,Europe
+Moldova,MDA,2019,5.6075,Europe
+Moldova,MDA,2020,5.766,Europe
+Moldova,MDA,2021,5.857,Europe
+Moldova,MDA,2022,5.819,Europe
+Moldova,MDA,2023,5.816,Europe
+Moldova,MDA,2024,5.819,Europe
+Moldova,MDA,2025,5.851,Europe
+Mongolia,MNG,2011,4.562,Asia
+Mongolia,MNG,2012,4.834,Asia
+Mongolia,MNG,2014,4.874,Asia
+Mongolia,MNG,2015,4.907,Asia
+Mongolia,MNG,2016,4.955,Asia
+Mongolia,MNG,2017,5.125,Asia
+Mongolia,MNG,2018,5.285,Asia
+Mongolia,MNG,2019,5.4562,Asia
+Mongolia,MNG,2020,5.677,Asia
+Mongolia,MNG,2021,5.761,Asia
+Mongolia,MNG,2022,5.84,Asia
+Mongolia,MNG,2023,5.696,Asia
+Mongolia,MNG,2024,5.833,Asia
+Mongolia,MNG,2025,5.936,Asia
+Montenegro,MNE,2011,5.147,Europe
+Montenegro,MNE,2012,5.299,Europe
+Montenegro,MNE,2014,5.192,Europe
+Montenegro,MNE,2015,5.161,Europe
+Montenegro,MNE,2016,5.237,Europe
+Montenegro,MNE,2017,5.347,Europe
+Montenegro,MNE,2018,5.523,Europe
+Montenegro,MNE,2019,5.5461,Europe
+Montenegro,MNE,2020,5.581,Europe
+Montenegro,MNE,2021,5.547,Europe
+Montenegro,MNE,2022,5.722,Europe
+Montenegro,MNE,2023,5.707,Europe
+Montenegro,MNE,2024,5.877,Europe
+Montenegro,MNE,2025,6.139,Europe
+Morocco,MAR,2011,4.793,Africa
+Morocco,MAR,2012,4.885,Africa
+Morocco,MAR,2014,5.013,Africa
+Morocco,MAR,2015,5.151,Africa
+Morocco,MAR,2016,5.235,Africa
+Morocco,MAR,2017,5.254,Africa
+Morocco,MAR,2018,5.208,Africa
+Morocco,MAR,2019,5.0948,Africa
+Morocco,MAR,2020,4.918,Africa
+Morocco,MAR,2021,5.06,Africa
+Morocco,MAR,2022,4.903,Africa
+Morocco,MAR,2023,4.795,Africa
+Morocco,MAR,2024,4.622,Africa
+Morocco,MAR,2025,4.646,Africa
+Mozambique,MOZ,2011,4.693,Africa
+Mozambique,MOZ,2012,4.971,Africa
+Mozambique,MOZ,2014,4.971,Africa
+Mozambique,MOZ,2016,4.55,Africa
+Mozambique,MOZ,2017,4.417,Africa
+Mozambique,MOZ,2018,4.466,Africa
+Mozambique,MOZ,2019,4.6236,Africa
+Mozambique,MOZ,2020,4.794,Africa
+Mozambique,MOZ,2021,5.048,Africa
+Mozambique,MOZ,2022,4.954,Africa
+Mozambique,MOZ,2023,5.216,Africa
+Mozambique,MOZ,2024,5.19,Africa
+Mozambique,MOZ,2025,5.336,Africa
+Myanmar,MMR,2011,5.322,Asia
+Myanmar,MMR,2012,4.439,Asia
+Myanmar,MMR,2014,4.307,Asia
+Myanmar,MMR,2015,4.395,Asia
+Myanmar,MMR,2016,4.545,Asia
+Myanmar,MMR,2017,4.308,Asia
+Myanmar,MMR,2018,4.36,Asia
+Myanmar,MMR,2019,4.308,Asia
+Myanmar,MMR,2020,4.426,Asia
+Myanmar,MMR,2021,4.394,Asia
+Myanmar,MMR,2022,4.372,Asia
+Myanmar,MMR,2023,4.354,Asia
+Myanmar,MMR,2024,4.321,Asia
+Myanmar,MMR,2025,4.287,Asia
+Namibia,NAM,2011,4.886,Africa
+Namibia,NAM,2015,4.574,Africa
+Namibia,NAM,2016,4.574,Africa
+Namibia,NAM,2017,4.441,Africa
+Namibia,NAM,2018,4.639,Africa
+Namibia,NAM,2019,4.5711,Africa
+Namibia,NAM,2020,4.574,Africa
+Namibia,NAM,2021,4.459,Africa
+Namibia,NAM,2022,4.631,Africa
+Namibia,NAM,2023,4.832,Africa
+Namibia,NAM,2024,4.911,Africa
+Namibia,NAM,2025,4.781,Africa
+Nepal,NPL,2011,4.474,Asia
+Nepal,NPL,2012,4.156,Asia
+Nepal,NPL,2014,4.514,Asia
+Nepal,NPL,2015,4.793,Asia
+Nepal,NPL,2016,4.962,Asia
+Nepal,NPL,2017,4.88,Asia
+Nepal,NPL,2018,4.913,Asia
+Nepal,NPL,2019,5.1372,Asia
+Nepal,NPL,2020,5.269,Asia
+Nepal,NPL,2021,5.377,Asia
+Nepal,NPL,2022,5.36,Asia
+Nepal,NPL,2023,5.158,Asia
+Nepal,NPL,2024,5.311,Asia
+Nepal,NPL,2025,5.147,Asia
+Netherlands,NLD,2011,7.512,Europe
+Netherlands,NLD,2012,7.512,Europe
+Netherlands,NLD,2014,7.378,Europe
+Netherlands,NLD,2015,7.339,Europe
+Netherlands,NLD,2016,7.377,Europe
+Netherlands,NLD,2017,7.441,Europe
+Netherlands,NLD,2018,7.488,Europe
+Netherlands,NLD,2019,7.4489,Europe
+Netherlands,NLD,2020,7.464,Europe
+Netherlands,NLD,2021,7.415,Europe
+Netherlands,NLD,2022,7.403,Europe
+Netherlands,NLD,2023,7.319,Europe
+Netherlands,NLD,2024,7.306,Europe
+Netherlands,NLD,2025,7.223,Europe
+New Zealand,NZL,2011,7.372,Oceania
+New Zealand,NZL,2012,7.221,Oceania
+New Zealand,NZL,2014,7.286,Oceania
+New Zealand,NZL,2015,7.334,Oceania
+New Zealand,NZL,2016,7.314,Oceania
+New Zealand,NZL,2017,7.324,Oceania
+New Zealand,NZL,2018,7.307,Oceania
+New Zealand,NZL,2019,7.2996,Oceania
+New Zealand,NZL,2020,7.277,Oceania
+New Zealand,NZL,2021,7.2,Oceania
+New Zealand,NZL,2022,7.123,Oceania
+New Zealand,NZL,2023,7.029,Oceania
+New Zealand,NZL,2024,6.952,Oceania
+New Zealand,NZL,2025,6.995,Oceania
+Nicaragua,NIC,2011,5.115,North America
+Nicaragua,NIC,2012,5.507,North America
+Nicaragua,NIC,2014,5.828,North America
+Nicaragua,NIC,2015,5.992,North America
+Nicaragua,NIC,2016,6.071,North America
+Nicaragua,NIC,2017,6.141,North America
+Nicaragua,NIC,2018,6.105,North America
+Nicaragua,NIC,2019,6.1371,North America
+Nicaragua,NIC,2020,5.972,North America
+Nicaragua,NIC,2021,6.165,North America
+Nicaragua,NIC,2022,6.259,North America
+Nicaragua,NIC,2023,6.284,North America
+Nicaragua,NIC,2024,6.33,North America
+Nicaragua,NIC,2025,6.301,North America
+Niger,NER,2011,4.122,Africa
+Niger,NER,2012,4.152,Africa
+Niger,NER,2014,3.845,Africa
+Niger,NER,2015,3.856,Africa
+Niger,NER,2016,4.028,Africa
+Niger,NER,2017,4.166,Africa
+Niger,NER,2018,4.628,Africa
+Niger,NER,2019,4.9096,Africa
+Niger,NER,2020,5.074,Africa
+Niger,NER,2021,5.003,Africa
+Niger,NER,2022,4.501,Africa
+Niger,NER,2023,4.556,Africa
+Niger,NER,2024,4.725,Africa
+Niger,NER,2025,4.94,Africa
+Nigeria,NGA,2011,4.856,Africa
+Nigeria,NGA,2012,5.248,Africa
+Nigeria,NGA,2014,5.268,Africa
+Nigeria,NGA,2015,4.875,Africa
+Nigeria,NGA,2016,5.074,Africa
+Nigeria,NGA,2017,5.155,Africa
+Nigeria,NGA,2018,5.265,Africa
+Nigeria,NGA,2019,4.7241,Africa
+Nigeria,NGA,2020,4.759,Africa
+Nigeria,NGA,2021,4.552,Africa
+Nigeria,NGA,2022,4.981,Africa
+Nigeria,NGA,2023,4.881,Africa
+Nigeria,NGA,2024,4.885,Africa
+Nigeria,NGA,2025,4.788,Africa
+North Macedonia,MKD,2011,4.369,Europe
+North Macedonia,MKD,2012,4.574,Europe
+North Macedonia,MKD,2014,5.007,Europe
+North Macedonia,MKD,2015,5.121,Europe
+North Macedonia,MKD,2016,5.175,Europe
+North Macedonia,MKD,2017,5.185,Europe
+North Macedonia,MKD,2018,5.274,Europe
+North Macedonia,MKD,2019,5.1598,Europe
+North Macedonia,MKD,2020,5.101,Europe
+North Macedonia,MKD,2021,5.199,Europe
+North Macedonia,MKD,2022,5.254,Europe
+North Macedonia,MKD,2023,5.369,Europe
+North Macedonia,MKD,2024,5.503,Europe
+North Macedonia,MKD,2025,5.719,Europe
+Northern Cyprus,OWID_CYN,2012,5.463,
+Northern Cyprus,OWID_CYN,2014,5.695,
+Northern Cyprus,OWID_CYN,2015,5.771,
+Northern Cyprus,OWID_CYN,2016,5.81,
+Northern Cyprus,OWID_CYN,2017,5.835,
+Northern Cyprus,OWID_CYN,2018,5.718,
+Northern Cyprus,OWID_CYN,2019,5.5355,
+Northern Cyprus,OWID_CYN,2020,5.536,
+Northern Cyprus,OWID_CYN,2021,5.467,
+Norway,NOR,2011,7.524,Europe
+Norway,NOR,2012,7.655,Europe
+Norway,NOR,2014,7.522,Europe
+Norway,NOR,2015,7.498,Europe
+Norway,NOR,2016,7.537,Europe
+Norway,NOR,2017,7.594,Europe
+Norway,NOR,2018,7.554,Europe
+Norway,NOR,2019,7.488,Europe
+Norway,NOR,2020,7.392,Europe
+Norway,NOR,2021,7.365,Europe
+Norway,NOR,2022,7.315,Europe
+Norway,NOR,2023,7.302,Europe
+Norway,NOR,2024,7.262,Europe
+Norway,NOR,2025,7.242,Europe
+Oman,OMN,2012,6.853,Asia
+Oman,OMN,2014,6.853,Asia
+Oman,OMN,2024,6.197,Asia
+Oman,OMN,2025,6.197,Asia
+Pakistan,PAK,2011,5.149,Asia
+Pakistan,PAK,2012,5.292,Asia
+Pakistan,PAK,2014,5.194,Asia
+Pakistan,PAK,2015,5.132,Asia
+Pakistan,PAK,2016,5.269,Asia
+Pakistan,PAK,2017,5.472,Asia
+Pakistan,PAK,2018,5.653,Asia
+Pakistan,PAK,2019,5.6933,Asia
+Pakistan,PAK,2020,4.934,Asia
+Pakistan,PAK,2021,4.516,Asia
+Pakistan,PAK,2022,4.555,Asia
+Pakistan,PAK,2023,4.657,Asia
+Pakistan,PAK,2024,4.768,Asia
+Pakistan,PAK,2025,4.868,Asia
+Palestine,PSE,2011,4.555,Asia
+Palestine,PSE,2012,4.7,Asia
+Palestine,PSE,2014,4.715,Asia
+Palestine,PSE,2015,4.754,Asia
+Palestine,PSE,2016,4.775,Asia
+Palestine,PSE,2017,4.743,Asia
+Palestine,PSE,2018,4.696,Asia
+Palestine,PSE,2019,4.5528,Asia
+Palestine,PSE,2020,4.517,Asia
+Palestine,PSE,2021,4.483,Asia
+Palestine,PSE,2022,4.908,Asia
+Palestine,PSE,2023,4.879,Asia
+Palestine,PSE,2024,4.78,Asia
+Palestine,PSE,2025,4.694,Asia
+Panama,PAN,2011,6.863,North America
+Panama,PAN,2012,7.143,North America
+Panama,PAN,2014,6.786,North America
+Panama,PAN,2015,6.701,North America
+Panama,PAN,2016,6.452,North America
+Panama,PAN,2017,6.43,North America
+Panama,PAN,2018,6.321,North America
+Panama,PAN,2019,6.3048,North America
+Panama,PAN,2020,6.18,North America
+Panama,PAN,2021,6.309,North America
+Panama,PAN,2022,6.265,North America
+Panama,PAN,2023,6.358,North America
+Panama,PAN,2024,6.407,North America
+Panama,PAN,2025,6.547,North America
+Paraguay,PRY,2011,5.398,South America
+Paraguay,PRY,2012,5.779,South America
+Paraguay,PRY,2014,5.878,South America
+Paraguay,PRY,2015,5.538,South America
+Paraguay,PRY,2016,5.493,South America
+Paraguay,PRY,2017,5.681,South America
+Paraguay,PRY,2018,5.743,South America
+Paraguay,PRY,2019,5.6921,South America
+Paraguay,PRY,2020,5.653,South America
+Paraguay,PRY,2021,5.578,South America
+Paraguay,PRY,2022,5.738,South America
+Paraguay,PRY,2023,5.977,South America
+Paraguay,PRY,2024,6.172,South America
+Paraguay,PRY,2025,6.198,South America
+Peru,PER,2011,5.258,South America
+Peru,PER,2012,5.776,South America
+Peru,PER,2014,5.824,South America
+Peru,PER,2015,5.743,South America
+Peru,PER,2016,5.715,South America
+Peru,PER,2017,5.663,South America
+Peru,PER,2018,5.697,South America
+Peru,PER,2019,5.7968,South America
+Peru,PER,2020,5.84,South America
+Peru,PER,2021,5.559,South America
+Peru,PER,2022,5.526,South America
+Peru,PER,2023,5.841,South America
+Peru,PER,2024,5.947,South America
+Peru,PER,2025,5.974,South America
+Philippines,PHL,2011,4.825,Asia
+Philippines,PHL,2012,4.985,Asia
+Philippines,PHL,2014,5.073,Asia
+Philippines,PHL,2015,5.279,Asia
+Philippines,PHL,2016,5.43,Asia
+Philippines,PHL,2017,5.524,Asia
+Philippines,PHL,2018,5.631,Asia
+Philippines,PHL,2019,6.006,Asia
+Philippines,PHL,2020,5.88,Asia
+Philippines,PHL,2021,5.904,Asia
+Philippines,PHL,2022,5.523,Asia
+Philippines,PHL,2023,6.048,Asia
+Philippines,PHL,2024,6.107,Asia
+Philippines,PHL,2025,6.206,Asia
+Poland,POL,2011,5.803,Europe
+Poland,POL,2012,5.822,Europe
+Poland,POL,2014,5.791,Europe
+Poland,POL,2015,5.835,Europe
+Poland,POL,2016,5.973,Europe
+Poland,POL,2017,6.123,Europe
+Poland,POL,2018,6.182,Europe
+Poland,POL,2019,6.1863,Europe
+Poland,POL,2020,6.166,Europe
+Poland,POL,2021,6.123,Europe
+Poland,POL,2022,6.26,Europe
+Poland,POL,2023,6.442,Europe
+Poland,POL,2024,6.673,Europe
+Poland,POL,2025,6.768,Europe
+Portugal,PRT,2011,5.327,Europe
+Portugal,PRT,2012,5.101,Europe
+Portugal,PRT,2014,5.102,Europe
+Portugal,PRT,2015,5.123,Europe
+Portugal,PRT,2016,5.195,Europe
+Portugal,PRT,2017,5.41,Europe
+Portugal,PRT,2018,5.693,Europe
+Portugal,PRT,2019,5.9109,Europe
+Portugal,PRT,2020,5.929,Europe
+Portugal,PRT,2021,6.016,Europe
+Portugal,PRT,2022,5.968,Europe
+Portugal,PRT,2023,6.03,Europe
+Portugal,PRT,2024,6.013,Europe
+Portugal,PRT,2025,6.029,Europe
+Puerto Rico,PRI,2011,6.593,North America
+Puerto Rico,PRI,2015,7.039,North America
+Qatar,QAT,2011,6.569,Asia
+Qatar,QAT,2012,6.666,Asia
+Qatar,QAT,2014,6.611,Asia
+Qatar,QAT,2015,6.375,Asia
+Qatar,QAT,2016,6.375,Asia
+Qatar,QAT,2017,6.374,Asia
+Qatar,QAT,2018,6.374,Asia
+Romania,ROU,2011,5.178,Europe
+Romania,ROU,2012,5.033,Europe
+Romania,ROU,2014,5.124,Europe
+Romania,ROU,2015,5.528,Europe
+Romania,ROU,2016,5.825,Europe
+Romania,ROU,2017,5.945,Europe
+Romania,ROU,2018,6.07,Europe
+Romania,ROU,2019,6.1237,Europe
+Romania,ROU,2020,6.14,Europe
+Romania,ROU,2021,6.477,Europe
+Romania,ROU,2022,6.589,Europe
+Romania,ROU,2023,6.491,Europe
+Romania,ROU,2024,6.563,Europe
+Romania,ROU,2025,6.629,Europe
+Russia,RUS,2011,5.284,Europe
+Russia,RUS,2012,5.464,Europe
+Russia,RUS,2014,5.716,Europe
+Russia,RUS,2015,5.856,Europe
+Russia,RUS,2016,5.963,Europe
+Russia,RUS,2017,5.81,Europe
+Russia,RUS,2018,5.648,Europe
+Russia,RUS,2019,5.546,Europe
+Russia,RUS,2020,5.477,Europe
+Russia,RUS,2021,5.459,Europe
+Russia,RUS,2022,5.661,Europe
+Russia,RUS,2023,5.785,Europe
+Russia,RUS,2024,5.945,Europe
+Russia,RUS,2025,5.834,Europe
+Rwanda,RWA,2011,4.204,Africa
+Rwanda,RWA,2012,3.715,Africa
+Rwanda,RWA,2014,3.465,Africa
+Rwanda,RWA,2015,3.515,Africa
+Rwanda,RWA,2016,3.471,Africa
+Rwanda,RWA,2017,3.408,Africa
+Rwanda,RWA,2018,3.334,Africa
+Rwanda,RWA,2019,3.3123,Africa
+Rwanda,RWA,2020,3.415,Africa
+Rwanda,RWA,2021,3.268,Africa
+Saudi Arabia,SAU,2011,6.597,Asia
+Saudi Arabia,SAU,2012,6.48,Asia
+Saudi Arabia,SAU,2014,6.411,Asia
+Saudi Arabia,SAU,2015,6.379,Asia
+Saudi Arabia,SAU,2016,6.344,Asia
+Saudi Arabia,SAU,2017,6.371,Asia
+Saudi Arabia,SAU,2018,6.375,Asia
+Saudi Arabia,SAU,2019,6.4065,Asia
+Saudi Arabia,SAU,2020,6.494,Asia
+Saudi Arabia,SAU,2021,6.523,Asia
+Saudi Arabia,SAU,2022,6.463,Asia
+Saudi Arabia,SAU,2023,6.594,Asia
+Saudi Arabia,SAU,2024,6.6,Asia
+Saudi Arabia,SAU,2025,6.817,Asia
+Senegal,SEN,2011,4.414,Africa
+Senegal,SEN,2012,3.959,Africa
+Senegal,SEN,2014,3.904,Africa
+Senegal,SEN,2015,4.219,Africa
+Senegal,SEN,2016,4.535,Africa
+Senegal,SEN,2017,4.631,Africa
+Senegal,SEN,2018,4.681,Africa
+Senegal,SEN,2019,4.9808,Africa
+Senegal,SEN,2020,5.132,Africa
+Senegal,SEN,2021,5.046,Africa
+Senegal,SEN,2022,4.855,Africa
+Senegal,SEN,2023,4.969,Africa
+Senegal,SEN,2024,4.856,Africa
+Senegal,SEN,2025,4.787,Africa
+Serbia,SRB,2011,4.564,Europe
+Serbia,SRB,2012,4.813,Europe
+Serbia,SRB,2014,5.123,Europe
+Serbia,SRB,2015,5.177,Europe
+Serbia,SRB,2016,5.395,Europe
+Serbia,SRB,2017,5.398,Europe
+Serbia,SRB,2018,5.603,Europe
+Serbia,SRB,2019,5.7782,Europe
+Serbia,SRB,2020,6.078,Europe
+Serbia,SRB,2021,6.178,Europe
+Serbia,SRB,2022,6.144,Europe
+Serbia,SRB,2023,6.411,Europe
+Serbia,SRB,2024,6.606,Europe
+Serbia,SRB,2025,6.691,Europe
+Sierra Leone,SLE,2011,3.586,Africa
+Sierra Leone,SLE,2012,4.318,Africa
+Sierra Leone,SLE,2014,4.507,Africa
+Sierra Leone,SLE,2015,4.635,Africa
+Sierra Leone,SLE,2016,4.709,Africa
+Sierra Leone,SLE,2017,4.571,Africa
+Sierra Leone,SLE,2018,4.374,Africa
+Sierra Leone,SLE,2019,3.9264,Africa
+Sierra Leone,SLE,2020,3.849,Africa
+Sierra Leone,SLE,2021,3.574,Africa
+Sierra Leone,SLE,2022,3.138,Africa
+Sierra Leone,SLE,2023,3.245,Africa
+Sierra Leone,SLE,2024,2.998,Africa
+Sierra Leone,SLE,2025,3.251,Africa
+Singapore,SGP,2011,6.549,Asia
+Singapore,SGP,2012,6.546,Asia
+Singapore,SGP,2014,6.798,Asia
+Singapore,SGP,2015,6.739,Asia
+Singapore,SGP,2016,6.572,Asia
+Singapore,SGP,2017,6.343,Asia
+Singapore,SGP,2018,6.262,Asia
+Singapore,SGP,2019,6.3771,Asia
+Singapore,SGP,2020,6.377,Asia
+Singapore,SGP,2021,6.48,Asia
+Singapore,SGP,2022,6.587,Asia
+Singapore,SGP,2023,6.523,Asia
+Singapore,SGP,2024,6.565,Asia
+Singapore,SGP,2025,6.585,Asia
+Slovakia,SVK,2011,5.657,Europe
+Slovakia,SVK,2012,5.969,Europe
+Slovakia,SVK,2014,5.995,Europe
+Slovakia,SVK,2015,6.078,Europe
+Slovakia,SVK,2016,6.098,Europe
+Slovakia,SVK,2017,6.173,Europe
+Slovakia,SVK,2018,6.198,Europe
+Slovakia,SVK,2019,6.2806,Europe
+Slovakia,SVK,2020,6.331,Europe
+Slovakia,SVK,2021,6.391,Europe
+Slovakia,SVK,2022,6.469,Europe
+Slovakia,SVK,2023,6.257,Europe
+Slovakia,SVK,2024,6.221,Europe
+Slovakia,SVK,2025,6.255,Europe
+Slovenia,SVN,2011,5.922,Europe
+Slovenia,SVN,2012,6.06,Europe
+Slovenia,SVN,2014,5.848,Europe
+Slovenia,SVN,2015,5.768,Europe
+Slovenia,SVN,2016,5.758,Europe
+Slovenia,SVN,2017,5.948,Europe
+Slovenia,SVN,2018,6.118,Europe
+Slovenia,SVN,2019,6.3634,Europe
+Slovenia,SVN,2020,6.461,Europe
+Slovenia,SVN,2021,6.63,Europe
+Slovenia,SVN,2022,6.65,Europe
+Slovenia,SVN,2023,6.743,Europe
+Slovenia,SVN,2024,6.792,Europe
+Slovenia,SVN,2025,6.868,Europe
+Somalia,SOM,2015,5.44,Africa
+Somalia,SOM,2016,5.151,Africa
+Somalia,SOM,2017,4.982,Africa
+Somalia,SOM,2018,4.668,Africa
+Somalia,SOM,2024,4.347,Africa
+Somalia,SOM,2025,4.508,Africa
+Somaliland,OWID_SML,2011,4.691,
+Somaliland,OWID_SML,2012,4.847,
+Somaliland,OWID_SML,2014,5.057,
+Somaliland,OWID_SML,2015,5.057,
+South Africa,ZAF,2011,5.101,Africa
+South Africa,ZAF,2012,4.963,Africa
+South Africa,ZAF,2014,4.642,Africa
+South Africa,ZAF,2015,4.459,Africa
+South Africa,ZAF,2016,4.829,Africa
+South Africa,ZAF,2017,4.724,Africa
+South Africa,ZAF,2018,4.722,Africa
+South Africa,ZAF,2019,4.8141,Africa
+South Africa,ZAF,2020,4.956,Africa
+South Africa,ZAF,2021,5.194,Africa
+South Africa,ZAF,2022,5.275,Africa
+South Africa,ZAF,2023,5.422,Africa
+South Africa,ZAF,2024,5.213,Africa
+South Africa,ZAF,2025,5.009,Africa
+South Korea,KOR,2011,5.643,Asia
+South Korea,KOR,2012,6.267,Asia
+South Korea,KOR,2014,5.984,Asia
+South Korea,KOR,2015,5.835,Asia
+South Korea,KOR,2016,5.838,Asia
+South Korea,KOR,2017,5.875,Asia
+South Korea,KOR,2018,5.895,Asia
+South Korea,KOR,2019,5.8724,Asia
+South Korea,KOR,2020,5.845,Asia
+South Korea,KOR,2021,5.935,Asia
+South Korea,KOR,2022,5.951,Asia
+South Korea,KOR,2023,6.058,Asia
+South Korea,KOR,2024,6.038,Asia
+South Korea,KOR,2025,6.04,Asia
+South Sudan,SSD,2015,3.832,
+South Sudan,SSD,2016,3.591,
+South Sudan,SSD,2017,3.254,
+South Sudan,SSD,2018,2.853,
+South Sudan,SSD,2019,2.8166,
+Spain,ESP,2011,6.761,Europe
+Spain,ESP,2012,6.322,Europe
+Spain,ESP,2014,6.329,Europe
+Spain,ESP,2015,6.361,Europe
+Spain,ESP,2016,6.403,Europe
+Spain,ESP,2017,6.31,Europe
+Spain,ESP,2018,6.354,Europe
+Spain,ESP,2019,6.4009,Europe
+Spain,ESP,2020,6.491,Europe
+Spain,ESP,2021,6.476,Europe
+Spain,ESP,2022,6.436,Europe
+Spain,ESP,2023,6.421,Europe
+Spain,ESP,2024,6.466,Europe
+Spain,ESP,2025,6.54,Europe
+Sri Lanka,LKA,2011,4.26,Asia
+Sri Lanka,LKA,2012,4.151,Asia
+Sri Lanka,LKA,2014,4.271,Asia
+Sri Lanka,LKA,2015,4.415,Asia
+Sri Lanka,LKA,2016,4.44,Asia
+Sri Lanka,LKA,2017,4.471,Asia
+Sri Lanka,LKA,2018,4.366,Asia
+Sri Lanka,LKA,2019,4.327,Asia
+Sri Lanka,LKA,2020,4.325,Asia
+Sri Lanka,LKA,2021,4.362,Asia
+Sri Lanka,LKA,2022,4.442,Asia
+Sri Lanka,LKA,2023,3.898,Asia
+Sri Lanka,LKA,2024,3.891,Asia
+Sri Lanka,LKA,2025,4.013,Asia
+Sudan,SDN,2011,4.424,Africa
+Sudan,SDN,2012,4.401,Africa
+Sudan,SDN,2014,4.55,Africa
+Sudan,SDN,2015,4.139,Africa
+Sudan,SDN,2016,4.139,Africa
+Sudan,SDN,2017,4.139,Africa
+Suriname,SUR,2012,6.269,South America
+Suriname,SUR,2014,6.269,South America
+Suriname,SUR,2015,6.269,South America
+Sweden,SWE,2011,7.379,Europe
+Sweden,SWE,2012,7.48,Europe
+Sweden,SWE,2014,7.364,Europe
+Sweden,SWE,2015,7.291,Europe
+Sweden,SWE,2016,7.284,Europe
+Sweden,SWE,2017,7.314,Europe
+Sweden,SWE,2018,7.343,Europe
+Sweden,SWE,2019,7.3535,Europe
+Sweden,SWE,2020,7.363,Europe
+Sweden,SWE,2021,7.384,Europe
+Sweden,SWE,2022,7.395,Europe
+Sweden,SWE,2023,7.344,Europe
+Sweden,SWE,2024,7.345,Europe
+Sweden,SWE,2025,7.255,Europe
+Switzerland,CHE,2011,7.499,Europe
+Switzerland,CHE,2012,7.65,Europe
+Switzerland,CHE,2014,7.587,Europe
+Switzerland,CHE,2015,7.509,Europe
+Switzerland,CHE,2016,7.494,Europe
+Switzerland,CHE,2017,7.487,Europe
+Switzerland,CHE,2018,7.48,Europe
+Switzerland,CHE,2019,7.5599,Europe
+Switzerland,CHE,2020,7.571,Europe
+Switzerland,CHE,2021,7.512,Europe
+Switzerland,CHE,2022,7.24,Europe
+Switzerland,CHE,2023,7.06,Europe
+Switzerland,CHE,2024,6.935,Europe
+Switzerland,CHE,2025,7.018,Europe
+Syria,SYR,2011,4.735,Asia
+Syria,SYR,2012,3.892,Asia
+Syria,SYR,2014,3.006,Asia
+Syria,SYR,2015,3.069,Asia
+Syria,SYR,2016,3.462,Asia
+Syria,SYR,2017,3.462,Asia
+Syria,SYR,2018,3.462,Asia
+Taiwan,TWN,2011,5.988,
+Taiwan,TWN,2012,6.221,
+Taiwan,TWN,2014,6.298,
+Taiwan,TWN,2015,6.379,
+Taiwan,TWN,2016,6.422,
+Taiwan,TWN,2017,6.441,
+Taiwan,TWN,2018,6.446,
+Taiwan,TWN,2019,6.4554,
+Taiwan,TWN,2020,6.584,
+Taiwan,TWN,2021,6.512,
+Taiwan,TWN,2022,6.535,
+Taiwan,TWN,2023,6.503,
+Taiwan,TWN,2024,6.669,
+Taiwan,TWN,2025,6.714,
+Tajikistan,TJK,2011,4.614,Asia
+Tajikistan,TJK,2012,4.38,Asia
+Tajikistan,TJK,2014,4.786,Asia
+Tajikistan,TJK,2015,4.996,Asia
+Tajikistan,TJK,2016,5.041,Asia
+Tajikistan,TJK,2017,5.352,Asia
+Tajikistan,TJK,2018,5.467,Asia
+Tajikistan,TJK,2019,5.5557,Asia
+Tajikistan,TJK,2020,5.466,Asia
+Tajikistan,TJK,2021,5.377,Asia
+Tajikistan,TJK,2022,5.33,Asia
+Tajikistan,TJK,2023,5.281,Asia
+Tajikistan,TJK,2024,5.411,Asia
+Tajikistan,TJK,2025,5.591,Asia
+Tanzania,TZA,2011,3.8,Africa
+Tanzania,TZA,2012,3.77,Africa
+Tanzania,TZA,2014,3.781,Africa
+Tanzania,TZA,2015,3.666,Africa
+Tanzania,TZA,2016,3.349,Africa
+Tanzania,TZA,2017,3.303,Africa
+Tanzania,TZA,2018,3.231,Africa
+Tanzania,TZA,2019,3.4762,Africa
+Tanzania,TZA,2020,3.623,Africa
+Tanzania,TZA,2021,3.702,Africa
+Tanzania,TZA,2022,3.694,Africa
+Tanzania,TZA,2023,3.781,Africa
+Tanzania,TZA,2024,3.8,Africa
+Tanzania,TZA,2025,3.902,Africa
+Thailand,THA,2011,5.804,Asia
+Thailand,THA,2012,6.371,Asia
+Thailand,THA,2014,6.455,Asia
+Thailand,THA,2015,6.474,Asia
+Thailand,THA,2016,6.424,Asia
+Thailand,THA,2017,6.072,Asia
+Thailand,THA,2018,6.008,Asia
+Thailand,THA,2019,5.9988,Asia
+Thailand,THA,2020,5.985,Asia
+Thailand,THA,2021,5.891,Asia
+Thailand,THA,2022,5.843,Asia
+Thailand,THA,2023,5.976,Asia
+Thailand,THA,2024,6.222,Asia
+Thailand,THA,2025,6.296,Asia
+Togo,TGO,2011,3.007,Africa
+Togo,TGO,2012,2.936,Africa
+Togo,TGO,2014,2.839,Africa
+Togo,TGO,2015,3.303,Africa
+Togo,TGO,2016,3.495,Africa
+Togo,TGO,2017,3.999,Africa
+Togo,TGO,2018,4.085,Africa
+Togo,TGO,2019,4.1872,Africa
+Togo,TGO,2020,4.107,Africa
+Togo,TGO,2021,4.112,Africa
+Togo,TGO,2022,4.137,Africa
+Togo,TGO,2023,4.214,Africa
+Togo,TGO,2024,4.315,Africa
+Togo,TGO,2025,4.277,Africa
+Trinidad and Tobago,TTO,2011,6.263,North America
+Trinidad and Tobago,TTO,2012,6.519,North America
+Trinidad and Tobago,TTO,2014,6.168,North America
+Trinidad and Tobago,TTO,2015,6.168,North America
+Trinidad and Tobago,TTO,2016,6.168,North America
+Trinidad and Tobago,TTO,2017,6.192,North America
+Trinidad and Tobago,TTO,2018,6.192,North America
+Trinidad and Tobago,TTO,2019,6.1919,North America
+Trinidad and Tobago,TTO,2024,5.905,North America
+Trinidad and Tobago,TTO,2025,5.905,North America
+Tunisia,TUN,2011,5.141,Africa
+Tunisia,TUN,2012,4.826,Africa
+Tunisia,TUN,2014,4.739,Africa
+Tunisia,TUN,2015,5.045,Africa
+Tunisia,TUN,2016,4.805,Africa
+Tunisia,TUN,2017,4.592,Africa
+Tunisia,TUN,2018,4.461,Africa
+Tunisia,TUN,2019,4.3922,Africa
+Tunisia,TUN,2020,4.596,Africa
+Tunisia,TUN,2021,4.516,Africa
+Tunisia,TUN,2022,4.497,Africa
+Tunisia,TUN,2023,4.422,Africa
+Tunisia,TUN,2024,4.552,Africa
+Tunisia,TUN,2025,4.798,Africa
+Turkey,TUR,2011,5.234,Asia
+Turkey,TUR,2012,5.345,Asia
+Turkey,TUR,2014,5.332,Asia
+Turkey,TUR,2015,5.389,Asia
+Turkey,TUR,2016,5.5,Asia
+Turkey,TUR,2017,5.483,Asia
+Turkey,TUR,2018,5.373,Asia
+Turkey,TUR,2019,5.1318,Asia
+Turkey,TUR,2020,4.948,Asia
+Turkey,TUR,2021,4.744,Asia
+Turkey,TUR,2022,4.614,Asia
+Turkey,TUR,2023,4.975,Asia
+Turkey,TUR,2024,5.262,Asia
+Turkey,TUR,2025,5.3,Asia
+Turkmenistan,TKM,2011,6.568,Asia
+Turkmenistan,TKM,2012,5.628,Asia
+Turkmenistan,TKM,2014,5.548,Asia
+Turkmenistan,TKM,2015,5.658,Asia
+Turkmenistan,TKM,2016,5.822,Asia
+Turkmenistan,TKM,2017,5.636,Asia
+Turkmenistan,TKM,2018,5.247,Asia
+Turkmenistan,TKM,2019,5.1191,Asia
+Turkmenistan,TKM,2020,5.066,Asia
+Turkmenistan,TKM,2021,5.474,Asia
+Uganda,UGA,2011,4.313,Africa
+Uganda,UGA,2012,4.443,Africa
+Uganda,UGA,2014,3.931,Africa
+Uganda,UGA,2015,3.739,Africa
+Uganda,UGA,2016,4.081,Africa
+Uganda,UGA,2017,4.161,Africa
+Uganda,UGA,2018,4.189,Africa
+Uganda,UGA,2019,4.432,Africa
+Uganda,UGA,2020,4.636,Africa
+Uganda,UGA,2021,4.603,Africa
+Uganda,UGA,2022,4.432,Africa
+Uganda,UGA,2023,4.372,Africa
+Uganda,UGA,2024,4.461,Africa
+Uganda,UGA,2025,4.491,Africa
+Ukraine,UKR,2011,5.089,Europe
+Ukraine,UKR,2012,5.057,Europe
+Ukraine,UKR,2014,4.681,Europe
+Ukraine,UKR,2015,4.324,Europe
+Ukraine,UKR,2016,4.096,Europe
+Ukraine,UKR,2017,4.103,Europe
+Ukraine,UKR,2018,4.332,Europe
+Ukraine,UKR,2019,4.5607,Europe
+Ukraine,UKR,2020,4.875,Europe
+Ukraine,UKR,2021,5.084,Europe
+Ukraine,UKR,2022,5.071,Europe
+Ukraine,UKR,2023,4.873,Europe
+Ukraine,UKR,2024,4.68,Europe
+Ukraine,UKR,2025,4.658,Europe
+United Arab Emirates,ARE,2011,6.977,Asia
+United Arab Emirates,ARE,2012,7.144,Asia
+United Arab Emirates,ARE,2014,6.901,Asia
+United Arab Emirates,ARE,2015,6.573,Asia
+United Arab Emirates,ARE,2016,6.648,Asia
+United Arab Emirates,ARE,2017,6.774,Asia
+United Arab Emirates,ARE,2018,6.825,Asia
+United Arab Emirates,ARE,2019,6.7908,Asia
+United Arab Emirates,ARE,2020,6.561,Asia
+United Arab Emirates,ARE,2021,6.576,Asia
+United Arab Emirates,ARE,2022,6.571,Asia
+United Arab Emirates,ARE,2023,6.733,Asia
+United Arab Emirates,ARE,2024,6.759,Asia
+United Arab Emirates,ARE,2025,6.821,
+United Kingdom,GBR,2011,6.936,Europe
+United Kingdom,GBR,2012,6.883,Europe
+United Kingdom,GBR,2014,6.867,Europe
+United Kingdom,GBR,2015,6.725,Europe
+United Kingdom,GBR,2016,6.714,Europe
+United Kingdom,GBR,2017,6.814,Europe
+United Kingdom,GBR,2018,7.054,Europe
+United Kingdom,GBR,2019,7.1645,Europe
+United Kingdom,GBR,2020,7.064,Europe
+United Kingdom,GBR,2021,6.943,Europe
+United Kingdom,GBR,2022,6.796,Europe
+United Kingdom,GBR,2023,6.749,Europe
+United Kingdom,GBR,2024,6.728,Europe
+United Kingdom,GBR,2025,6.694,Europe
+United States,USA,2011,7.27,North America
+United States,USA,2012,7.082,North America
+United States,USA,2014,7.119,North America
+United States,USA,2015,7.104,North America
+United States,USA,2016,6.993,North America
+United States,USA,2017,6.886,North America
+United States,USA,2018,6.892,North America
+United States,USA,2019,6.9396,North America
+United States,USA,2020,6.951,North America
+United States,USA,2021,6.977,North America
+United States,USA,2022,6.894,North America
+United States,USA,2023,6.725,North America
+United States,USA,2024,6.724,North America
+United States,USA,2025,6.816,North America
+Uruguay,URY,2011,5.898,South America
+Uruguay,URY,2012,6.355,South America
+Uruguay,URY,2014,6.485,South America
+Uruguay,URY,2015,6.545,South America
+Uruguay,URY,2016,6.454,South America
+Uruguay,URY,2017,6.379,South America
+Uruguay,URY,2018,6.293,South America
+Uruguay,URY,2019,6.4401,South America
+Uruguay,URY,2020,6.431,South America
+Uruguay,URY,2021,6.474,South America
+Uruguay,URY,2022,6.494,South America
+Uruguay,URY,2023,6.611,South America
+Uruguay,URY,2024,6.661,South America
+Uruguay,URY,2025,6.635,South America
+Uzbekistan,UZB,2011,5.225,Asia
+Uzbekistan,UZB,2012,5.623,Asia
+Uzbekistan,UZB,2014,6.003,Asia
+Uzbekistan,UZB,2015,5.987,Asia
+Uzbekistan,UZB,2016,5.971,Asia
+Uzbekistan,UZB,2017,6.096,Asia
+Uzbekistan,UZB,2018,6.174,Asia
+Uzbekistan,UZB,2019,6.2576,Asia
+Uzbekistan,UZB,2020,6.179,Asia
+Uzbekistan,UZB,2021,6.063,Asia
+Uzbekistan,UZB,2022,6.014,Asia
+Uzbekistan,UZB,2023,6.195,Asia
+Uzbekistan,UZB,2024,6.193,Asia
+Uzbekistan,UZB,2025,6.283,Asia
+Venezuela,VEN,2011,6.922,
+Venezuela,VEN,2012,7.039,
+Venezuela,VEN,2014,6.81,
+Venezuela,VEN,2015,6.084,
+Venezuela,VEN,2016,5.25,
+Venezuela,VEN,2017,4.806,
+Venezuela,VEN,2018,4.707,
+Venezuela,VEN,2019,5.0532,
+Venezuela,VEN,2020,4.892,
+Venezuela,VEN,2021,4.925,
+Venezuela,VEN,2022,5.211,
+Venezuela,VEN,2023,5.607,
+Venezuela,VEN,2024,5.683,
+Venezuela,VEN,2025,5.756,
+Vietnam,VNM,2011,5.425,Asia
+Vietnam,VNM,2012,5.533,Asia
+Vietnam,VNM,2014,5.36,Asia
+Vietnam,VNM,2015,5.061,Asia
+Vietnam,VNM,2016,5.074,Asia
+Vietnam,VNM,2017,5.103,Asia
+Vietnam,VNM,2018,5.175,Asia
+Vietnam,VNM,2019,5.3535,Asia
+Vietnam,VNM,2020,5.411,Asia
+Vietnam,VNM,2021,5.485,Asia
+Vietnam,VNM,2022,5.763,Asia
+Vietnam,VNM,2023,6.043,Asia
+Vietnam,VNM,2024,6.352,Asia
+Vietnam,VNM,2025,6.428,Asia
+Yemen,YEM,2011,4.454,
+Yemen,YEM,2012,4.054,
+Yemen,YEM,2014,4.077,
+Yemen,YEM,2015,3.724,
+Yemen,YEM,2016,3.593,
+Yemen,YEM,2017,3.355,
+Yemen,YEM,2018,3.38,
+Yemen,YEM,2019,3.5274,
+Yemen,YEM,2020,3.658,
+Yemen,YEM,2021,4.197,
+Yemen,YEM,2023,3.561,
+Yemen,YEM,2024,3.561,
+Yemen,YEM,2025,3.532,
+Zambia,ZMB,2011,4.705,Africa
+Zambia,ZMB,2012,5.006,Africa
+Zambia,ZMB,2014,5.129,Africa
+Zambia,ZMB,2015,4.795,Africa
+Zambia,ZMB,2016,4.514,Africa
+Zambia,ZMB,2017,4.377,Africa
+Zambia,ZMB,2018,4.107,Africa
+Zambia,ZMB,2019,3.7594,Africa
+Zambia,ZMB,2020,4.073,Africa
+Zambia,ZMB,2021,3.76,Africa
+Zambia,ZMB,2022,3.982,Africa
+Zambia,ZMB,2023,3.502,Africa
+Zambia,ZMB,2024,3.912,Africa
+Zambia,ZMB,2025,4.106,Africa
+Zimbabwe,ZWE,2011,3.978,Africa
+Zimbabwe,ZWE,2012,4.827,Africa
+Zimbabwe,ZWE,2014,4.61,Africa
+Zimbabwe,ZWE,2015,4.193,Africa
+Zimbabwe,ZWE,2016,3.875,Africa
+Zimbabwe,ZWE,2017,3.692,Africa
+Zimbabwe,ZWE,2018,3.663,Africa
+Zimbabwe,ZWE,2019,3.2992,Africa
+Zimbabwe,ZWE,2020,3.145,Africa
+Zimbabwe,ZWE,2021,2.995,Africa
+Zimbabwe,ZWE,2022,3.204,Africa
+Zimbabwe,ZWE,2023,3.341,Africa
+Zimbabwe,ZWE,2024,3.396,Africa
+Zimbabwe,ZWE,2025,3.346,Africa

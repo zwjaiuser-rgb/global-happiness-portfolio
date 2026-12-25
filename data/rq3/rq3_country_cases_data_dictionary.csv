@@ -1,0 +1,13 @@
+﻿Field,Definition,Unit,Source,Notes
+GDP_Index_2011_100,GDP per capita indexed to 100 in 2011,Index,Calculated from GDP_per_capita,"First year 2011; relative index, not real growth"
+Happiness_Change_From_First_Obs,Happiness minus the country-specific first observed year score,Score change,Calculated from Happiness,First observed year is 2011 for these countries
+WHR_Life_Evaluation_3yr,"World Happiness Report life evaluation, three-year average",0-10 score,WHR 2025 Figure 2.1,Report-year measure; not same series as supplied annual Happiness
+WHR_Social_Support_Contribution,Model contribution attributed to social support,Contribution points,WHR 2025 Figure 2.1,"Explanatory decomposition, not raw survey percentage; available report years only"
+WHR_Freedom_Contribution,Model contribution attributed to freedom to make life choices,Contribution points,WHR 2025 Figure 2.1,"Explanatory decomposition, not raw survey percentage; available report years only"
+WHR_Health_Contribution,Model contribution attributed to healthy life expectancy,Contribution points,WHR 2025 Figure 2.1,"Explanatory decomposition, not raw survey percentage; available report years only"
+WHR_Corruption_Contribution,Model contribution attributed to perceptions of corruption,Contribution points,WHR 2025 Figure 2.1,"Explanatory decomposition, not raw survey percentage; available report years only"
+WHR_Generosity_Contribution,Model contribution attributed to generosity,Contribution points,WHR 2025 Figure 2.1,"Explanatory decomposition, not raw survey percentage; available report years only"
+WHR_Log_GDP_Contribution,Model contribution attributed to log GDP per capita,Contribution points,WHR 2025 Figure 2.1,"Explanatory decomposition, not raw GDP value"
+GDP_per_capita,GDP per capita value from supplied source,As supplied,User-provided rq3_economy.csv,Currency/price basis not specified in source
+Happiness,Happiness score from supplied source,Score,User-provided rq3_economy.csv,Keep distinct from WHR three-year average
+WHR dataset coverage,Official Data for Figure 2.1,Report years 2011-2024,https://files.worldhappiness.report/WHR25_Data_Figure_2.1v3.xlsx,Six explanatory factor contributions populated for 2019-2024; missing years left blank

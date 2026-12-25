@@ -1,0 +1,11 @@
+﻿指标代码,指标名称,定义,单位,世界银行代码,来源类型,来源文件,来源链接,限制
+gdp_per_capita,人均GDP,源表gdp_per_capita列,原表单位未注明,,项目既有数据，沿用原表年份和数值,印度_年度分析宽表_2011-2025.csv,,原表未注明币种、价格基期或PPP口径，不标为实际GDP增长。2013缺失，保留空值。
+happiness_score,幸福评分,源表happiness_score列,原表分值,,项目既有数据，沿用原表年份和数值,印度_年度分析宽表_2011-2025.csv,,原表未充分注明调查年/报告年及是否滚动平均；不擅自重标年份。2013缺失，保留空值。
+youth_unemployment_rate_pct,青年失业率,青年失业率（15–24岁失业人口占该年龄段劳动力人口）,%青年劳动力人口,SL.UEM.1524.ZS,ILO模型估计，经世界银行WDI发布,india_employment_2011_2025.csv,https://api.worldbank.org/v2/country/IND/indicator/SL.UEM.1524.ZS,分母仅为参与劳动力市场的青年，不是全部青年人口；均为ILO模型估计。
+employment_to_population_ratio_pct,就业人口比率,就业人口占15岁及以上人口比例,%15岁及以上人口,SL.EMP.TOTL.SP.ZS,ILO模型估计，经世界银行WDI发布,india_employment_2011_2025.csv,https://api.worldbank.org/v2/country/IND/indicator/SL.EMP.TOTL.SP.ZS,不区分工作质量；下降可能来自失业或退出劳动力市场；均为ILO模型估计。
+vulnerable_employment_share_pct,脆弱就业占比,自营劳动者与家庭帮工占总就业人数比例,%就业人口,SL.EMP.VULN.ZS,ILO模型估计，经世界银行WDI发布,india_employment_2011_2025.csv,https://api.worldbank.org/v2/country/IND/indicator/SL.EMP.VULN.ZS,模型化分类指标，不是个人层面的保障覆盖率；与自雇有重叠；均为ILO模型估计。
+female_labor_force_participation_rate_pct,女性劳动力参与率,女性劳动力参与率（女性劳动力占15岁及以上女性人口）,%15岁及以上女性人口,SL.TLF.CACT.FE.ZS,ILO模型估计，经世界银行WDI发布,india_employment_2011_2025.csv,https://api.worldbank.org/v2/country/IND/indicator/SL.TLF.CACT.FE.ZS,包括失业但正在求职者；不反映无偿照料劳动；均为ILO模型估计。
+unemployment_rate_pct,总体失业率,失业人口占劳动力人口比例,%劳动力人口,SL.UEM.TOTL.ZS,ILO模型估计，经世界银行WDI发布,india_employment_2011_2025.csv,https://api.worldbank.org/v2/country/IND/indicator/SL.UEM.TOTL.ZS,不含退出劳动力市场者；不能衡量工资、工时或工作保障；均为ILO模型估计。
+wage_salaried_employment_share_pct,受薪就业占比,受薪/工资就业人数占总就业人数比例,%就业人口,SL.EMP.WORK.ZS,ILO模型估计，经世界银行WDI发布,india_employment_2011_2025.csv,https://api.worldbank.org/v2/country/IND/indicator/SL.EMP.WORK.ZS,受薪不等同于正式、稳定或高质量就业；均为ILO模型估计。
+self_employment_share_pct,自雇就业占比,自雇就业人数占总就业人数比例,%就业人口,SL.EMP.SELF.ZS,ILO模型估计，经世界银行WDI发布,india_employment_2011_2025.csv,https://api.worldbank.org/v2/country/IND/indicator/SL.EMP.SELF.ZS,包含雇主、自营劳动者及家庭帮工等不同情况，不能一概判为低质量；均为ILO模型估计。
+male_labor_force_participation_rate_pct,男性劳动力参与率,男性劳动力参与率（男性劳动力占15岁及以上男性人口）,%15岁及以上男性人口,SL.TLF.CACT.MA.ZS,ILO模型估计，经世界银行WDI发布,india_employment_2011_2025.csv,https://api.worldbank.org/v2/country/IND/indicator/SL.TLF.CACT.MA.ZS,包括失业但正在求职者；不反映就业质量；均为ILO模型估计。

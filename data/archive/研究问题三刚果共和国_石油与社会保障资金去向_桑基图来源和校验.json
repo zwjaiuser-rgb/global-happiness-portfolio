@@ -1,0 +1,75 @@
+{
+  "sources": {
+    "WB_ICR_2024": {
+      "name": "World Bank, Lisungi Safety Nets System Project, Implementation Completion and Results Report (P145263)",
+      "url": "https://documents1.worldbank.org/curated/en/099111124112029221/pdf/BOSIB1b55c4f490ca19a1b1b7a848347be2.pdf",
+      "date": "2024-11",
+      "locator": "Annex 3, Project Cost by Component; Annex 4, Efficiency Analysis, detailed cost table and Likouala midline results",
+      "status": "Completion report: actual project costs, USD million. Annex 3 total 31.53; not the financing-page disbursement total."
+    },
+    "COG_MOF_2026": {
+      "name": "Ministère des Finances du Congo, Présentation du projet de loi de règlement exercice 2025",
+      "url": "https://www.finances.gouv.cg/fr/articles/pr%C3%A9sentation-du-projet-de-loi-de-r%C3%A8glement-exercice-2025-et-du-projet-de-loi-de-finances-de",
+      "date": "2026-10-13",
+      "locator": "Présentation du projet de loi de règlement du budget de l’État, exercice 2025",
+      "status": "Draft settlement announcement, 2025 budget collections and payments. Published FCFA values converted to FCFA billion."
+    }
+  },
+  "reconciliations": [
+    {
+      "scene": "project",
+      "node": "cct",
+      "inflow": "12.14",
+      "outflow": "12.14",
+      "balanced": true
+    },
+    {
+      "scene": "project",
+      "node": "iga",
+      "inflow": "5.65",
+      "outflow": "5.65",
+      "balanced": true
+    },
+    {
+      "scene": "project",
+      "node": "health",
+      "inflow": "2.62",
+      "outflow": "2.62",
+      "balanced": true
+    },
+    {
+      "scene": "project",
+      "node": "education",
+      "inflow": "3.04",
+      "outflow": "3.04",
+      "balanced": true
+    },
+    {
+      "scene": "project",
+      "node": "system",
+      "inflow": "2.02",
+      "outflow": "2.02",
+      "balanced": true
+    },
+    {
+      "scene": "project",
+      "node": "management",
+      "inflow": "6.06",
+      "outflow": "6.06",
+      "balanced": true
+    },
+    {
+      "scene": "fiscal",
+      "node": "budget",
+      "inflow": "2276.544",
+      "outflow": "2276.544",
+      "balanced": true
+    }
+  ],
+  "notes": [
+    "Fiscal figures use the October 2026 settlement draft announcement, not commitment amounts from the earlier 2025 budget execution report.",
+    "Actual project cost in Annex 3 is distinct from the financing-page disbursement amount.",
+    "Likouala consumption impact is a local program evaluation result. Do not attribute national happiness changes to this project.",
+    "No proxy allocations, GDP shares, employment counts, or happiness score products are used as monetary flow widths."
+  ]
+}

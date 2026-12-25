@@ -1,0 +1,22 @@
+字段名（原始）,中文字段名,字段定义,单位,来源或计算口径,数据覆盖与注意事项
+Country,国家,国家名称,文本,刚果共和国（Republic of the Congo）,与刚果民主共和国（COD）区分
+ISO3,国家代码,ISO三位国家代码,文本,COG,表示刚果共和国
+Year,年份,数据对应的年份,年,来源数据年份,2013年原始数据中缺失；不要插值或当作零
+Happiness_Score,幸福度评分,项目原始数据中的年度幸福度或生活评价评分,评分,用户提供的 rq3_economy.csv，经项目增强表整理,与世界幸福报告三年平均生活评价及因素贡献值分开解释
+GDP_per_capita_as_supplied,人均GDP（原始数据）,项目数据中提供的人均GDP数值,原始数据单位,用户提供的 rq3_economy.csv,原文件没有说明货币和价格口径；不宜直接称为实际GDP或美元
+Healthy_Life_Expectancy_years,健康预期寿命,出生时健康预期寿命,年,项目已有增强表；来源为世界幸福报告2025图2.1数据,仅原表有值的年份填入；其余为空
+WHR_Social_Support_Contribution_points,幸福报告社会支持贡献值,世界幸福报告模型中归因于社会支持因素的解释贡献,贡献分,世界幸福报告2025图2.1数据,2019–2024有值；是模型分解贡献，不是原始问卷分数、社会保障支出或百分比
+Oil_Rents_pct_GDP,石油租金占GDP比重,石油资源租金占GDP的比重,占GDP百分比,世界银行WDI指标 NY.GDP.PETR.RT.ZS,有值年份为2011、2012、2014–2021；石油租金不是石油行业增加值，也不是政府石油收入
+Agriculture_Value_Added_pct_GDP,农业增加值占GDP比重,农业、林业和渔业增加值占GDP的比重,占GDP百分比,世界银行WDI指标 NV.AGR.TOTL.ZS,有值年份为2011、2012、2014–2025；分项总和不一定恰好为100%
+Industry_Value_Added_pct_GDP,工业增加值占GDP比重,工业增加值占GDP的比重,占GDP百分比,世界银行WDI指标 NV.IND.TOTL.ZS,有值年份为2011、2012、2014–2025；工业包含石油相关活动，不能直接称为石油GDP
+Services_Value_Added_pct_GDP,服务业增加值占GDP比重,服务业增加值占GDP的比重,占GDP百分比,世界银行WDI指标 NV.SRV.TOTL.ZS,有值年份为2011、2012、2014–2025；与油气/非油气GDP分类不是同一种划分
+Government_Consumption_pct_GDP,政府最终消费支出占GDP比重,一般政府最终消费支出占GDP的比重,占GDP百分比,世界银行WDI指标 NE.CON.GOVT.ZS,有值年份为2011、2012、2014–2025；不是政府全部支出，也不是社会支出
+Health_Expenditure_pct_GDP,卫生支出占GDP比重,经常性卫生支出占GDP的比重,占GDP百分比,世界银行WDI指标 SH.XPD.CHEX.GD.ZS,有值年份为2011、2012、2014–2023；包含公共和私人卫生支出，不代表公共卫生支出单项
+Unemployment_pct,失业率,国际劳工组织模型估计的失业人口占劳动力比例,劳动力百分比,世界银行WDI指标 SL.UEM.TOTL.ZS,有值年份为2011、2012、2014–2025；模型估计未充分体现非正规就业和就业不足
+Nominal_Hydrocarbon_GDP_CFAF_billion,名义油气部门GDP,油气部门名义GDP,十亿中非法郎（当年价格）,IMF刚果共和国国别报告26/78表1,仅2024–2025；2024为初步值，2025为工作人员修订估计；2024起油气部门口径包括石油和天然气
+Nominal_Nonhydrocarbon_GDP_CFAF_billion,名义非油气部门GDP,非油气部门名义GDP,十亿中非法郎（当年价格）,IMF刚果共和国国别报告26/78表1,仅2024–2025；2024为初步值，2025为工作人员修订估计
+IMF_Nominal_GDP_CFAF_billion,IMF名义GDP,IMF报告所列名义GDP总额,十亿中非法郎（当年价格）,IMF刚果共和国国别报告26/78表1,仅2024–2025；用于与油气及非油气部门GDP核对，不与人均GDP原始字段直接比较
+Public_Debt_pct_GDP_IMF,公共债务占GDP比重,IMF报告口径下的公共债务与GDP之比,占GDP百分比,IMF刚果共和国国别报告26/78表1,仅2024–2025；2024为初步值，2025为工作人员修订估计
+Oil_NonOil_GDP_Source_Status,油气与非油气GDP数据状态,标记油气和非油气GDP数据的估计状态,文本,IMF报告表格状态说明,2024为初步值；2025为工作人员修订估计；其他年份为空代表没有该组数值
+Public_Debt_Source_Status,公共债务数据状态,标记公共债务数据的估计状态,文本,IMF报告表格状态说明,2024为初步值；2025为工作人员修订估计；其他年份为空代表没有该组数值
+Data_Source_Note,数据来源提示,提示读者查看字段字典并说明空值含义,文本,本项目生成,空值表示来源未提供或该年份不可用，不代表数值为0
